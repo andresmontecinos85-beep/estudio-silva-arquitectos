@@ -1,4 +1,5 @@
 import mediaManifest from './mediaManifest.json';
+import { assetUrl } from '../utils/assetUrl';
 
 export interface HeroSlide {
   src: string;
@@ -49,7 +50,7 @@ export const siteConfig = {
   quote: {
     text: '«La arquitectura es un diálogo constante entre el territorio, el programa y las personas que habitan cada espacio.»',
     author: 'Patricio Silva P., Nelson Albayay G. & Ricardo Hernández S. — Socios Directores',
-    thumb: '/media/studio/team.webp',
+    thumb: assetUrl('/media/studio/team.webp'),
   },
   contact: {
     address: 'Cerro El Plomo 5931 Of. 1014, Las Condes, Santiago, Chile',
@@ -64,37 +65,37 @@ export const siteConfig = {
       behance: 'https://www.behance.net/',
     },
   },
-  preloaderImage: '/media/projects/edificios-albamar/01.webp',
-  ctaBannerImage: '/media/projects/centro-comercial-paseo-dunas/02.webp',
+  preloaderImage: assetUrl('/media/projects/edificios-albamar/01.webp'),
+  ctaBannerImage: assetUrl('/media/projects/centro-comercial-paseo-dunas/02.webp'),
   contactGalleryImages: [
-    '/media/projects/edificios-albamar/01.webp',
-    '/media/projects/edificio-la-foresta-del-mar/01.webp',
-    '/media/projects/edificio-corporativo-minvest/01.webp',
+    assetUrl('/media/projects/edificios-albamar/01.webp'),
+    assetUrl('/media/projects/edificio-la-foresta-del-mar/01.webp'),
+    assetUrl('/media/projects/edificio-corporativo-minvest/01.webp'),
   ],
   heroSlides: [
     {
-      src: '/media/projects/centro-comercial-open-kennedy/01.webp',
+      src: assetUrl('/media/projects/centro-comercial-open-kennedy/01.webp'),
       alt: 'Centro Comercial Open Kennedy, Las Condes',
       projectTitle: 'Centro Comercial Open Kennedy',
       location: 'Las Condes, Santiago',
       slug: 'centro-comercial-open-kennedy',
     },
     {
-      src: '/media/projects/edificios-albamar/02.webp',
+      src: assetUrl('/media/projects/edificios-albamar/02.webp'),
       alt: 'Edificios Albamar, Viña del Mar',
       projectTitle: 'Edificios Albamar',
       location: 'Viña del Mar',
       slug: 'edificios-albamar',
     },
     {
-      src: '/media/projects/centro-comercial-arboleda/01.webp',
+      src: assetUrl('/media/projects/centro-comercial-arboleda/01.webp'),
       alt: 'Centro Comercial Arboleda, Viña del Mar',
       projectTitle: 'Centro Comercial Arboleda',
       location: 'Viña del Mar',
       slug: 'centro-comercial-arboleda',
     },
     {
-      src: '/media/projects/centro-comercial-paseo-dunas/01.webp',
+      src: assetUrl('/media/projects/centro-comercial-paseo-dunas/01.webp'),
       alt: 'Centro Comercial Paseo Dunas, Viña del Mar',
       projectTitle: 'Centro Comercial Paseo Dunas',
       location: 'Viña del Mar',
@@ -107,7 +108,10 @@ export const siteConfig = {
     { value: 10, suffix: '+', label: 'Años como Estudio Silva' },
     { value: 6, suffix: '', label: 'Áreas de especialidad' },
   ] satisfies StatItem[],
-  teamPhoto: mediaManifest.studio.team,
+  teamPhoto: {
+    ...mediaManifest.studio.team,
+    src: assetUrl(mediaManifest.studio.team.src),
+  },
   teamGroups: [
     {
       role: 'Arquitectos Socios',
@@ -128,7 +132,7 @@ export const siteConfig = {
       title: 'Desarrollo integral de alta complejidad',
       description:
         'Abordamos desde centros comerciales de gran escala y edificios de salud hasta torres residenciales, sedes corporativas e interiorismo corporativo con el mismo rigor técnico.',
-      image: '/media/projects/edificios-albamar/01.webp',
+      image: assetUrl('/media/projects/edificios-albamar/01.webp'),
       imageAlt: 'Detalle arquitectónico Edificios Albamar',
     },
     {
@@ -136,7 +140,7 @@ export const siteConfig = {
       title: 'Visión inmobiliaria y constructiva',
       description:
         'Más de dos décadas de experiencia colaborando con las principales inmobiliarias, grupos retail e instituciones del país, optimizando cabidas, normativas y constructibilidad.',
-      image: '/media/projects/centro-comercial-open-kennedy/01.webp',
+      image: assetUrl('/media/projects/centro-comercial-open-kennedy/01.webp'),
       imageAlt: 'Fachada Centro Comercial Open Kennedy',
     },
     {
@@ -144,7 +148,7 @@ export const siteConfig = {
       title: 'Acompañamiento cercano y transparente',
       description:
         'Un equipo multidisciplinario liderado directamente por sus arquitectos socios, asegurando continuidad creativa y control técnico en cada etapa del proyecto.',
-      image: '/media/projects/edificio-la-foresta-del-mar/01.webp',
+      image: assetUrl('/media/projects/edificio-la-foresta-del-mar/01.webp'),
       imageAlt: 'Hall de acceso Edificio La Foresta del Mar',
     },
     {
@@ -152,7 +156,7 @@ export const siteConfig = {
       title: 'Vanguardia espacial, material y visual',
       description:
         'Integramos modelado BIM, coordinación de especialidades y visualización arquitectónica avanzada para validar decisiones de diseño antes y durante la ejecución en obra.',
-      image: '/media/projects/edificio-balmaceda/01.webp',
+      image: assetUrl('/media/projects/edificio-balmaceda/01.webp'),
       imageAlt: 'Edificio Balmaceda en Reñaca',
     },
   ] satisfies AdvantageItem[],

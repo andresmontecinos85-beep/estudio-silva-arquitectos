@@ -1,5 +1,6 @@
 import { ProjectCategory } from './projects';
 import { FaqItem } from './siteConfig';
+import { assetUrl } from '../utils/assetUrl';
 
 export interface DeliverableItem {
   title: string;
@@ -29,7 +30,7 @@ export interface ServiceArea {
   faqs: FaqItem[];
 }
 
-export const serviceAreas: ServiceArea[] = [
+const rawServiceAreas: ServiceArea[] = [
   {
     slug: 'centros-comerciales',
     categoryKey: 'centros-comerciales',
@@ -619,6 +620,16 @@ export const serviceAreas: ServiceArea[] = [
     ],
   },
 ];
+
+export const serviceAreas: ServiceArea[] = rawServiceAreas.map((area) => ({
+  ...area,
+  heroImage: assetUrl(area.heroImage),
+  carouselImage: assetUrl(area.carouselImage),
+  processSteps: area.processSteps.map((step) => ({
+    ...step,
+    image: assetUrl(step.image),
+  })),
+}));
 
 export function getServiceBySlug(slug: string | undefined): ServiceArea | undefined {
   return serviceAreas.find((s) => s.slug === slug);

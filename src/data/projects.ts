@@ -1,4 +1,5 @@
 import mediaManifest from './mediaManifest.json';
+import { assetUrl } from '../utils/assetUrl';
 
 export type ProjectCategory =
   | 'centros-comerciales'
@@ -58,7 +59,10 @@ export const CATEGORY_FILTERS: { key: 'all' | ProjectCategory; label: string }[]
 const manifestProjects = mediaManifest.projects as Record<string, MediaItem[]>;
 
 function getGallery(slug: string): MediaItem[] {
-  return manifestProjects[slug] ?? [];
+  return (manifestProjects[slug] ?? []).map((item) => ({
+    ...item,
+    src: assetUrl(item.src),
+  }));
 }
 
 function getCover(slug: string, index = 0): string {
