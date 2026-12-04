@@ -1,0 +1,61 @@
+/* Bloom3D-inspired editorial design tokens for Estudio Silva Arquitectos */
+:root {
+  /* Colors */
+  --bg-canvas: #ffffff;
+  --bg-surface: #f7f7f7;
+  --bg-badge: #f5f5f5;
+  --bg-dark: #1a1a1a;
+  --bg-dark-elevated: #262626;
+
+  --ink-primary: #1f1f1f;
+  --ink-secondary: #6e6e6e;
+  --ink-muted: #8a8a8a;
+  --ink-on-dark: #ffffff;
+  --ink-on-dark-muted: #a3a3a3;
+
+  --border-subtle: #e5e5e5;
+  --border-dark: rgba(255, 255, 255, 0.14);
+
+  /* Brand Accent (exclusively for logo 'silva') */
+  --brand-red: #dc0d15;
+
+  /* Typography */
+  --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-logo: 'Questrial', 'Plus Jakarta Sans', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Editorial Hero Palette (Tysha-inspired) */
+  --cream-ink: #eae6de;
+  --cream-muted: rgba(234, 230, 222, 0.78);
+  --ground-dark: #0b0b0a;
+  --ease-tysha: cubic-bezier(0.16, 0.84, 0.24, 1);
+
+  /* Radii & Geometry */
+  --radius-none: 0px;
+
+  /* Spacing & Layout */
+  --container-padding-x: clamp(1.25rem, 3vw, 2.5rem);
+  --section-space-lg: clamp(4.5rem, 8vw, 8.5rem);
+  --section-space-md: clamp(3rem, 5vw, 5.5rem);
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast: 240ms;
+  --duration-med: 420ms;
+  --duration-slow: 800ms;
+
+  /* Z-index layers */
+  --z-base: 1;
+  --z-overlay: 10;
+  --z-navbar: 80;
+  --z-backdrop: 90;
+  --z-drawer: 100;
+  --z-preloader: 200;
+}
+
+@media screen and (min-width: 1921px) {
+  html {
+    font-size: 20px;
+  }
+}

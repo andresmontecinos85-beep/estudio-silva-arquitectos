@@ -1,0 +1,871 @@
+{
+  "projects": {
+    "centro-comercial-open-kennedy": [
+      {
+        "src": "/media/projects/centro-comercial-open-kennedy/01.webp",
+        "width": 1326,
+        "height": 888,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/centro-comercial-open-kennedy/02.webp",
+        "width": 1321,
+        "height": 814,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/centro-comercial-open-kennedy/03.webp",
+        "width": 948,
+        "height": 608,
+        "highRes": false
+      }
+    ],
+    "centro-comercial-mallplaza-mirador-bio-bio": [
+      {
+        "src": "/media/projects/centro-comercial-mallplaza-mirador-bio-bio/01.webp",
+        "width": 986,
+        "height": 658,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/centro-comercial-mallplaza-mirador-bio-bio/02.webp",
+        "width": 480,
+        "height": 360,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/centro-comercial-mallplaza-mirador-bio-bio/03.webp",
+        "width": 1852,
+        "height": 1156,
+        "highRes": false
+      }
+    ],
+    "centro-comercial-autoshopping": [
+      {
+        "src": "/media/projects/centro-comercial-autoshopping/01.webp",
+        "width": 1920,
+        "height": 639,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/centro-comercial-autoshopping/02.webp",
+        "width": 1920,
+        "height": 1079,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/centro-comercial-autoshopping/03.webp",
+        "width": 1920,
+        "height": 1075,
+        "highRes": false
+      }
+    ],
+    "centro-comercial-open-bosque": [
+      {
+        "src": "/media/projects/centro-comercial-open-bosque/01.webp",
+        "width": 1920,
+        "height": 1280,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/centro-comercial-open-bosque/02.webp",
+        "width": 1920,
+        "height": 1280,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/centro-comercial-open-bosque/03.webp",
+        "width": 1920,
+        "height": 870,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/centro-comercial-open-bosque/04.webp",
+        "width": 1225,
+        "height": 700,
+        "highRes": false
+      }
+    ],
+    "centro-comercial-paseo-dunas": [
+      {
+        "src": "/media/projects/centro-comercial-paseo-dunas/01.webp",
+        "width": 1920,
+        "height": 1080,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/centro-comercial-paseo-dunas/02.webp",
+        "width": 1920,
+        "height": 1080,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/centro-comercial-paseo-dunas/03.webp",
+        "width": 1920,
+        "height": 1080,
+        "highRes": false
+      }
+    ],
+    "centro-comercial-arboleda": [
+      {
+        "src": "/media/projects/centro-comercial-arboleda/01.webp",
+        "width": 1920,
+        "height": 1080,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/centro-comercial-arboleda/02.webp",
+        "width": 1920,
+        "height": 1080,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/centro-comercial-arboleda/03.webp",
+        "width": 1920,
+        "height": 1080,
+        "highRes": false
+      }
+    ],
+    "edificio-terrazas-de-cochoa": [
+      {
+        "src": "/media/projects/edificio-terrazas-de-cochoa/01.webp",
+        "width": 1200,
+        "height": 706,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/edificio-terrazas-de-cochoa/02.webp",
+        "width": 819,
+        "height": 1024,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/edificio-terrazas-de-cochoa/03.webp",
+        "width": 819,
+        "height": 1024,
+        "highRes": false
+      }
+    ],
+    "edificio-la-foresta-i": [
+      {
+        "src": "/media/projects/edificio-la-foresta-i/01.webp",
+        "width": 1920,
+        "height": 1275,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-la-foresta-i/02.webp",
+        "width": 1920,
+        "height": 1255,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-la-foresta-i/03.webp",
+        "width": 1920,
+        "height": 1272,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-la-foresta-i/04.webp",
+        "width": 1920,
+        "height": 1260,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-la-foresta-i/05.webp",
+        "width": 1224,
+        "height": 803,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/edificio-la-foresta-i/06.webp",
+        "width": 1267,
+        "height": 803,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/edificio-la-foresta-i/07.webp",
+        "width": 752,
+        "height": 443,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/edificio-la-foresta-i/08.webp",
+        "width": 755,
+        "height": 447,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/edificio-la-foresta-i/09.webp",
+        "width": 753,
+        "height": 448,
+        "highRes": false
+      }
+    ],
+    "edificios-albamar": [
+      {
+        "src": "/media/projects/edificios-albamar/01.webp",
+        "width": 1920,
+        "height": 1280,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificios-albamar/02.webp",
+        "width": 1920,
+        "height": 1280,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificios-albamar/03.webp",
+        "width": 1920,
+        "height": 1280,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificios-albamar/04.webp",
+        "width": 1920,
+        "height": 2881,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificios-albamar/05.webp",
+        "width": 1920,
+        "height": 1280,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificios-albamar/06.webp",
+        "width": 1920,
+        "height": 1393,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificios-albamar/07.webp",
+        "width": 1920,
+        "height": 2000,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificios-albamar/08.webp",
+        "width": 1920,
+        "height": 1280,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificios-albamar/09.webp",
+        "width": 1920,
+        "height": 1440,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/edificios-albamar/10.webp",
+        "width": 1107,
+        "height": 435,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/edificios-albamar/11.webp",
+        "width": 1366,
+        "height": 1070,
+        "highRes": false
+      }
+    ],
+    "edificio-la-foresta-del-mar": [
+      {
+        "src": "/media/projects/edificio-la-foresta-del-mar/01.webp",
+        "width": 1920,
+        "height": 2880,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-la-foresta-del-mar/02.webp",
+        "width": 1920,
+        "height": 1280,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-la-foresta-del-mar/03.webp",
+        "width": 1920,
+        "height": 2560,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-la-foresta-del-mar/04.webp",
+        "width": 1276,
+        "height": 831,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/edificio-la-foresta-del-mar/05.webp",
+        "width": 1920,
+        "height": 708,
+        "highRes": false
+      }
+    ],
+    "edificio-alto-lilenes": [
+      {
+        "src": "/media/projects/edificio-alto-lilenes/01.webp",
+        "width": 934,
+        "height": 1280,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/edificio-alto-lilenes/02.webp",
+        "width": 1920,
+        "height": 1440,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/edificio-alto-lilenes/03.webp",
+        "width": 1920,
+        "height": 2560,
+        "highRes": false
+      }
+    ],
+    "edificio-lomas-de-cochoa": [
+      {
+        "src": "/media/projects/edificio-lomas-de-cochoa/01.webp",
+        "width": 1824,
+        "height": 1276,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/edificio-lomas-de-cochoa/02.webp",
+        "width": 1920,
+        "height": 1080,
+        "highRes": false
+      }
+    ],
+    "edificios-playa-mar-i-y-ii": [
+      {
+        "src": "/media/projects/edificios-playa-mar-i-y-ii/01.webp",
+        "width": 1920,
+        "height": 2900,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificios-playa-mar-i-y-ii/02.webp",
+        "width": 1920,
+        "height": 1272,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificios-playa-mar-i-y-ii/03.webp",
+        "width": 1920,
+        "height": 2898,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificios-playa-mar-i-y-ii/04.webp",
+        "width": 1920,
+        "height": 2755,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificios-playa-mar-i-y-ii/05.webp",
+        "width": 1920,
+        "height": 1261,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificios-playa-mar-i-y-ii/06.webp",
+        "width": 1920,
+        "height": 1272,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificios-playa-mar-i-y-ii/07.webp",
+        "width": 1920,
+        "height": 1080,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificios-playa-mar-i-y-ii/08.webp",
+        "width": 1654,
+        "height": 930,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/edificios-playa-mar-i-y-ii/09.webp",
+        "width": 606,
+        "height": 915,
+        "highRes": false
+      }
+    ],
+    "edificio-palmas-de-renaca": [
+      {
+        "src": "/media/projects/edificio-palmas-de-renaca/01.webp",
+        "width": 1920,
+        "height": 2822,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-palmas-de-renaca/02.webp",
+        "width": 1920,
+        "height": 2899,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-palmas-de-renaca/03.webp",
+        "width": 1920,
+        "height": 2868,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-palmas-de-renaca/04.webp",
+        "width": 1920,
+        "height": 1274,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-palmas-de-renaca/05.webp",
+        "width": 1920,
+        "height": 1459,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-palmas-de-renaca/06.webp",
+        "width": 1920,
+        "height": 2847,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-palmas-de-renaca/07.webp",
+        "width": 1120,
+        "height": 928,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/edificio-palmas-de-renaca/08.webp",
+        "width": 1421,
+        "height": 1230,
+        "highRes": false
+      }
+    ],
+    "clinica-san-carlos-de-apoquindo": [
+      {
+        "src": "/media/projects/clinica-san-carlos-de-apoquindo/01.webp",
+        "width": 1280,
+        "height": 960,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/clinica-san-carlos-de-apoquindo/02.webp",
+        "width": 367,
+        "height": 626,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/clinica-san-carlos-de-apoquindo/03.webp",
+        "width": 553,
+        "height": 829,
+        "highRes": false
+      }
+    ],
+    "centro-medico-lira-85": [
+      {
+        "src": "/media/projects/centro-medico-lira-85/01.webp",
+        "width": 867,
+        "height": 1053,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/centro-medico-lira-85/02.webp",
+        "width": 962,
+        "height": 1282,
+        "highRes": false
+      }
+    ],
+    "centro-ciencias-biologicas": [
+      {
+        "src": "/media/projects/centro-ciencias-biologicas/01.webp",
+        "width": 284,
+        "height": 346,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/centro-ciencias-biologicas/02.webp",
+        "width": 244,
+        "height": 419,
+        "highRes": false
+      }
+    ],
+    "edificio-corporativo-minvest": [
+      {
+        "src": "/media/projects/edificio-corporativo-minvest/01.webp",
+        "width": 1432,
+        "height": 1026,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/edificio-corporativo-minvest/02.webp",
+        "width": 639,
+        "height": 959,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/edificio-corporativo-minvest/03.webp",
+        "width": 607,
+        "height": 927,
+        "highRes": false
+      }
+    ],
+    "edificio-corporativo-sodimac": [
+      {
+        "src": "/media/projects/edificio-corporativo-sodimac/01.webp",
+        "width": 1920,
+        "height": 1280,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/edificio-corporativo-sodimac/02.webp",
+        "width": 1920,
+        "height": 2560,
+        "highRes": false
+      }
+    ],
+    "edificio-balmaceda": [
+      {
+        "src": "/media/projects/edificio-balmaceda/01.webp",
+        "width": 1920,
+        "height": 1264,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-balmaceda/02.webp",
+        "width": 1920,
+        "height": 2899,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-balmaceda/03.webp",
+        "width": 1920,
+        "height": 1440,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-balmaceda/04.webp",
+        "width": 1920,
+        "height": 2868,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-balmaceda/05.webp",
+        "width": 891,
+        "height": 1345,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/edificio-balmaceda/06.webp",
+        "width": 1400,
+        "height": 921,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/edificio-balmaceda/07.webp",
+        "width": 957,
+        "height": 1429,
+        "highRes": false
+      }
+    ],
+    "hotel-best-western-premier-las-condes": [
+      {
+        "src": "/media/projects/hotel-best-western-premier-las-condes/01.webp",
+        "width": 1920,
+        "height": 1275,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/hotel-best-western-premier-las-condes/02.webp",
+        "width": 1920,
+        "height": 1275,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/hotel-best-western-premier-las-condes/03.webp",
+        "width": 1920,
+        "height": 1253,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/hotel-best-western-premier-las-condes/04.webp",
+        "width": 640,
+        "height": 980,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/hotel-best-western-premier-las-condes/05.webp",
+        "width": 1920,
+        "height": 2890,
+        "highRes": false
+      }
+    ],
+    "casinos-hoteles-dreams-temuco-valdivia-y-punta-arenas": [
+      {
+        "src": "/media/projects/casinos-hoteles-dreams-temuco-valdivia-y-punta-arenas/01.webp",
+        "width": 1920,
+        "height": 1285,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/casinos-hoteles-dreams-temuco-valdivia-y-punta-arenas/02.webp",
+        "width": 1920,
+        "height": 1285,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/casinos-hoteles-dreams-temuco-valdivia-y-punta-arenas/03.webp",
+        "width": 1200,
+        "height": 803,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/casinos-hoteles-dreams-temuco-valdivia-y-punta-arenas/04.webp",
+        "width": 438,
+        "height": 257,
+        "highRes": false
+      }
+    ],
+    "habilitacion-oficinas-gs1-chile": [
+      {
+        "src": "/media/projects/habilitacion-oficinas-gs1-chile/01.webp",
+        "width": 1920,
+        "height": 1080,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/habilitacion-oficinas-gs1-chile/02.webp",
+        "width": 1920,
+        "height": 1080,
+        "highRes": false
+      }
+    ],
+    "habilitacion-hall-acceso-edificio-albamar": [
+      {
+        "src": "/media/projects/habilitacion-hall-acceso-edificio-albamar/01.webp",
+        "width": 1920,
+        "height": 1080,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/habilitacion-hall-acceso-edificio-albamar/02.webp",
+        "width": 1920,
+        "height": 1080,
+        "highRes": false
+      }
+    ],
+    "habilitacion-hall-ascensores-edificio-vespucio-100": [
+      {
+        "src": "/media/projects/habilitacion-hall-ascensores-edificio-vespucio-100/01.webp",
+        "width": 1567,
+        "height": 881,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/habilitacion-hall-ascensores-edificio-vespucio-100/02.webp",
+        "width": 1566,
+        "height": 881,
+        "highRes": false
+      }
+    ],
+    "habilitacion-oficinas-corporativas-b-b": [
+      {
+        "src": "/media/projects/habilitacion-oficinas-corporativas-b-b/01.webp",
+        "width": 909,
+        "height": 511,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/habilitacion-oficinas-corporativas-b-b/02.webp",
+        "width": 698,
+        "height": 512,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/habilitacion-oficinas-corporativas-b-b/03.webp",
+        "width": 825,
+        "height": 498,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/habilitacion-oficinas-corporativas-b-b/04.webp",
+        "width": 766,
+        "height": 511,
+        "highRes": false
+      }
+    ],
+    "habilitacion-sucursal-prime-santander-titanium": [
+      {
+        "src": "/media/projects/habilitacion-sucursal-prime-santander-titanium/01.webp",
+        "width": 1258,
+        "height": 839,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/habilitacion-sucursal-prime-santander-titanium/02.webp",
+        "width": 1267,
+        "height": 845,
+        "highRes": false
+      }
+    ],
+    "habilitacion-sucursal-ing-apoquindo": [
+      {
+        "src": "/media/projects/habilitacion-sucursal-ing-apoquindo/01.webp",
+        "width": 1586,
+        "height": 891,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/habilitacion-sucursal-ing-apoquindo/02.webp",
+        "width": 1586,
+        "height": 824,
+        "highRes": false
+      }
+    ],
+    "hall-acceso-edificio-minvest": [
+      {
+        "src": "/media/projects/hall-acceso-edificio-minvest/01.webp",
+        "width": 1024,
+        "height": 768,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/hall-acceso-edificio-minvest/02.webp",
+        "width": 1024,
+        "height": 768,
+        "highRes": false
+      },
+      {
+        "src": "/media/projects/hall-acceso-edificio-minvest/03.webp",
+        "width": 842,
+        "height": 1876,
+        "highRes": false
+      }
+    ],
+    "habilitacion-sala-de-reuniones-anglo-american": [
+      {
+        "src": "/media/projects/habilitacion-sala-de-reuniones-anglo-american/01.webp",
+        "width": 1920,
+        "height": 1129,
+        "highRes": false
+      }
+    ]
+  },
+  "studio": {
+    "team": {
+      "src": "/media/studio/team.webp",
+      "width": 1600,
+      "height": 1067
+    }
+  },
+  "extras": {
+    "bordemar": [
+      {
+        "src": "/media/extras/bordemar-1.webp",
+        "width": 1920,
+        "height": 1280,
+        "name": "Bordemar 1"
+      },
+      {
+        "src": "/media/extras/bordemar-2.webp",
+        "width": 1920,
+        "height": 821,
+        "name": "Bordemar 2"
+      },
+      {
+        "src": "/media/extras/bordemar-3.webp",
+        "width": 1920,
+        "height": 677,
+        "name": "Bordemar 3"
+      }
+    ],
+    "coraceros": [
+      {
+        "src": "/media/extras/coraceros-1.webp",
+        "width": 1920,
+        "height": 1078,
+        "name": "CORACEROS 1"
+      },
+      {
+        "src": "/media/extras/coraceros-2.webp",
+        "width": 1920,
+        "height": 2855,
+        "name": "CORACEROS 2"
+      }
+    ],
+    "nueva-libertad": [
+      {
+        "src": "/media/extras/nueva-libertad-1.webp",
+        "width": 1920,
+        "height": 2865,
+        "name": "NUEVA LIBERTAD 1"
+      }
+    ],
+    "nuevo-poniente": [
+      {
+        "src": "/media/extras/nuevo-poniente-2.webp",
+        "width": 1920,
+        "height": 2899,
+        "name": "NUEVO PONIENTE 2"
+      }
+    ],
+    "reina-victoria": [
+      {
+        "src": "/media/extras/reina-victoria-1.webp",
+        "width": 1920,
+        "height": 2899,
+        "name": "REINA VICTORIA 1"
+      },
+      {
+        "src": "/media/extras/reina-victoria-2.webp",
+        "width": 1920,
+        "height": 2953,
+        "name": "REINA VICTORIA 2"
+      },
+      {
+        "src": "/media/extras/reina-victoria-4.webp",
+        "width": 1920,
+        "height": 2899,
+        "name": "REINA VICTORIA 4"
+      },
+      {
+        "src": "/media/extras/reina-victoria-8.webp",
+        "width": 1920,
+        "height": 2399,
+        "name": "REINA VICTORIA 8"
+      }
+    ],
+    "torremar": [
+      {
+        "src": "/media/extras/torremar-1.webp",
+        "width": 1920,
+        "height": 2864,
+        "name": "TORREMAR 1"
+      },
+      {
+        "src": "/media/extras/torremar-10.webp",
+        "width": 1920,
+        "height": 1285,
+        "name": "TORREMAR 10"
+      },
+      {
+        "src": "/media/extras/torremar-2.webp",
+        "width": 1920,
+        "height": 2702,
+        "name": "TORREMAR 2"
+      },
+      {
+        "src": "/media/extras/torremar-4.webp",
+        "width": 1920,
+        "height": 2899,
+        "name": "TORREMAR 4"
+      },
+      {
+        "src": "/media/extras/torremar-6.webp",
+        "width": 1920,
+        "height": 1272,
+        "name": "TORREMAR 6"
+      }
+    ]
+  }
+}
