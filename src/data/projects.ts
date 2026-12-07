@@ -78,9 +78,9 @@ function getCover(slug: string, index = 0): string {
 export const projects: Project[] = [
   {
     slug: 'centro-comercial-open-kennedy',
-    order: 1,
+    order: 4,
     featured: true,
-    featuredOrder: 1,
+    featuredOrder: 4,
     title: 'Centro Comercial Open Kennedy',
     category: 'centros-comerciales',
     categoryLabel: 'Centros Comerciales',
@@ -101,9 +101,9 @@ export const projects: Project[] = [
   },
   {
     slug: 'edificios-albamar',
-    order: 2,
+    order: 1,
     featured: true,
-    featuredOrder: 2,
+    featuredOrder: 1,
     title: 'Edificios Albamar',
     category: 'viviendas',
     categoryLabel: 'Viviendas',
@@ -124,9 +124,9 @@ export const projects: Project[] = [
   },
   {
     slug: 'centro-comercial-paseo-dunas',
-    order: 3,
+    order: 2,
     featured: true,
-    featuredOrder: 3,
+    featuredOrder: 2,
     title: 'Centro Comercial Paseo Dunas',
     category: 'centros-comerciales',
     categoryLabel: 'Centros Comerciales',
@@ -147,9 +147,9 @@ export const projects: Project[] = [
   },
   {
     slug: 'centro-comercial-arboleda',
-    order: 4,
+    order: 3,
     featured: true,
-    featuredOrder: 4,
+    featuredOrder: 3,
     title: 'Centro Comercial Arboleda',
     category: 'centros-comerciales',
     categoryLabel: 'Centros Comerciales',
@@ -170,7 +170,7 @@ export const projects: Project[] = [
   },
   {
     slug: 'edificio-la-foresta-del-mar',
-    order: 5,
+    order: 6,
     featured: true,
     featuredOrder: 5,
     title: 'Edificio La Foresta del Mar',
@@ -193,9 +193,9 @@ export const projects: Project[] = [
   },
   {
     slug: 'edificio-palmas-de-renaca',
-    order: 6,
+    order: 16,
     featured: true,
-    featuredOrder: 6,
+    featuredOrder: 8,
     title: 'Edificio Palmas de Reñaca',
     category: 'viviendas',
     categoryLabel: 'Viviendas',
@@ -216,9 +216,9 @@ export const projects: Project[] = [
   },
   {
     slug: 'clinica-san-carlos-de-apoquindo',
-    order: 7,
+    order: 19,
     featured: true,
-    featuredOrder: 7,
+    featuredOrder: 9,
     title: 'Clínica San Carlos de Apoquindo',
     category: 'salud',
     categoryLabel: 'Salud',
@@ -239,9 +239,9 @@ export const projects: Project[] = [
   },
   {
     slug: 'edificio-corporativo-minvest',
-    order: 8,
+    order: 11,
     featured: true,
-    featuredOrder: 8,
+    featuredOrder: 6,
     title: 'Edificio Corporativo MINVEST',
     category: 'oficinas',
     categoryLabel: 'Oficinas',
@@ -262,9 +262,9 @@ export const projects: Project[] = [
   },
   {
     slug: 'edificio-balmaceda',
-    order: 9,
+    order: 20,
     featured: true,
-    featuredOrder: 9,
+    featuredOrder: 10,
     title: 'Edificio Balmaceda',
     category: 'oficinas',
     categoryLabel: 'Oficinas',
@@ -285,9 +285,9 @@ export const projects: Project[] = [
   },
   {
     slug: 'hotel-best-western-premier-las-condes',
-    order: 10,
+    order: 15,
     featured: true,
-    featuredOrder: 10,
+    featuredOrder: 7,
     title: 'Hotel Best Western Premier Las Condes',
     category: 'hoteles',
     categoryLabel: 'Hoteles',
@@ -308,9 +308,9 @@ export const projects: Project[] = [
   },
   {
     slug: 'habilitacion-oficinas-gs1-chile',
-    order: 11,
+    order: 24,
     featured: true,
-    featuredOrder: 11,
+    featuredOrder: 12,
     title: 'Habilitación Oficinas GS1 Chile',
     category: 'interiorismo',
     categoryLabel: 'Interiorismo',
@@ -331,9 +331,9 @@ export const projects: Project[] = [
   },
   {
     slug: 'habilitacion-hall-acceso-edificio-albamar',
-    order: 12,
+    order: 23,
     featured: true,
-    featuredOrder: 12,
+    featuredOrder: 11,
     title: 'Habilitación Hall Acceso Edificio Albamar',
     category: 'interiorismo',
     categoryLabel: 'Interiorismo',
@@ -354,7 +354,7 @@ export const projects: Project[] = [
   },
   {
     slug: 'centro-comercial-mallplaza-mirador-bio-bio',
-    order: 13,
+    order: 8,
     featured: false,
     title: 'Centro Comercial Mallplaza Mirador Bio-Bio',
     category: 'centros-comerciales',
@@ -376,7 +376,7 @@ export const projects: Project[] = [
   },
   {
     slug: 'centro-comercial-autoshopping',
-    order: 14,
+    order: 12,
     featured: false,
     title: 'Centro Comercial AutoShopping',
     category: 'centros-comerciales',
@@ -398,7 +398,7 @@ export const projects: Project[] = [
   },
   {
     slug: 'centro-comercial-open-bosque',
-    order: 15,
+    order: 17,
     featured: false,
     title: 'Centro Comercial OPEN Bosque',
     category: 'centros-comerciales',
@@ -419,30 +419,8 @@ export const projects: Project[] = [
     gallery: getGallery('centro-comercial-open-bosque'),
   },
   {
-    slug: 'edificio-terrazas-de-cochoa',
-    order: 16,
-    featured: false,
-    title: 'Edificio Terrazas de Cochoa',
-    category: 'viviendas',
-    categoryLabel: 'Viviendas',
-    location: 'Viña del Mar',
-    year: '2015',
-    status: 'Construido',
-    client: 'Inmobiliaria Numancia',
-    area: '24.000 m² aprox.',
-    architects: 'Estudio Silva Arquitectos',
-    summary:
-      'Edificio residencial escalonado de 24.000 m² adaptado a la fuerte pendiente de Cochoa para maximizar la vista panorámica al mar.',
-    description: [
-      'Para Inmobiliaria Numancia, Terrazas de Cochoa aprovecha la ladera costera mediante niveles escalonados con amplias terrazas privadas.',
-      'La relación entre geometría horizontal y barandas vidriadas mantiene limpias las visuales hacia la bahía de Concón.',
-    ],
-    coverImage: getCover('edificio-terrazas-de-cochoa'),
-    gallery: getGallery('edificio-terrazas-de-cochoa'),
-  },
-  {
     slug: 'edificio-la-foresta-i',
-    order: 17,
+    order: 9,
     featured: false,
     title: 'Edificio La Foresta I',
     category: 'viviendas',
@@ -464,7 +442,7 @@ export const projects: Project[] = [
   },
   {
     slug: 'edificio-alto-lilenes',
-    order: 18,
+    order: 5,
     featured: false,
     title: 'Edificio Alto Lilenes',
     category: 'viviendas',
@@ -486,7 +464,7 @@ export const projects: Project[] = [
   },
   {
     slug: 'edificio-lomas-de-cochoa',
-    order: 19,
+    order: 7,
     featured: false,
     title: 'Edificio Lomas de Cochoa',
     category: 'viviendas',
@@ -508,7 +486,7 @@ export const projects: Project[] = [
   },
   {
     slug: 'edificios-playa-mar-i-y-ii',
-    order: 20,
+    order: 10,
     featured: false,
     title: 'Edificios Playa Mar I y II',
     category: 'viviendas',
@@ -574,7 +552,7 @@ export const projects: Project[] = [
   },
   {
     slug: 'edificio-corporativo-sodimac',
-    order: 23,
+    order: 14,
     featured: false,
     title: 'Edificio Corporativo SODIMAC',
     category: 'oficinas',
@@ -596,7 +574,7 @@ export const projects: Project[] = [
   },
   {
     slug: 'casinos-hoteles-dreams-temuco-valdivia-y-punta-arenas',
-    order: 24,
+    order: 18,
     featured: false,
     title: 'Casinos Hoteles Dreams',
     category: 'hoteles',
@@ -706,7 +684,7 @@ export const projects: Project[] = [
   },
   {
     slug: 'hall-acceso-edificio-minvest',
-    order: 29,
+    order: 13,
     featured: false,
     title: 'Hall Acceso Edificio MINVEST',
     category: 'interiorismo',
@@ -728,7 +706,7 @@ export const projects: Project[] = [
   },
   {
     slug: 'habilitacion-sala-de-reuniones-anglo-american',
-    order: 30,
+    order: 29,
     featured: false,
     title: 'Sala de Reuniones Anglo American',
     category: 'interiorismo',
@@ -791,14 +769,26 @@ export const archiveProjects: ArchiveProjectItem[] = [
   },
 ];
 
+function getSortableYear(year: string): number {
+  const parsed = Number.parseInt(year, 10);
+  return Number.isNaN(parsed) ? -1 : parsed;
+}
+
 export function getSortedProjects(): Project[] {
-  return [...projects].sort((a, b) => a.order - b.order);
+  return [...projects].sort((a, b) => {
+    const yearDiff = getSortableYear(b.year) - getSortableYear(a.year);
+    return yearDiff !== 0 ? yearDiff : a.order - b.order;
+  });
 }
 
 export function getFeaturedProjects(): Project[] {
   return projects
     .filter((p) => p.featured)
-    .sort((a, b) => (a.featuredOrder ?? 999) - (b.featuredOrder ?? 999));
+    .sort((a, b) => {
+      const yearDiff = getSortableYear(b.year) - getSortableYear(a.year);
+      if (yearDiff !== 0) return yearDiff;
+      return (a.featuredOrder ?? 999) - (b.featuredOrder ?? 999);
+    });
 }
 
 export function getProjectsByCategory(category: 'all' | ProjectCategory): Project[] {

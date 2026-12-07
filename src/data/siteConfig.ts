@@ -56,13 +56,14 @@ export const siteConfig = {
     address: 'Cerro El Plomo 5931 Of. 1014, Las Condes, Santiago, Chile',
     phoneDisplay: '+56 2 2789 5107',
     phoneHref: 'tel:+56227895107',
+    whatsappDisplay: '+56 9 9236 1525',
+    whatsappHref:
+      'https://wa.me/56992361525?text=Hola%20Patricio%2C%20me%20gustar%C3%ADa%20conversar%20sobre%20un%20proyecto%20de%20arquitectura.',
     // Datos generales temporales listos para reemplazar por informacion definitiva
     email: 'contacto@estudiosilva.cl',
     scheduleUrl: '/contacto#agendar',
     socials: {
-      instagram: 'https://www.instagram.com/',
-      linkedin: 'https://www.linkedin.com/',
-      behance: 'https://www.behance.net/',
+      instagram: 'https://www.instagram.com/estudio_silva_arquitectos/',
     },
   },
   preloaderImage: assetUrl('/media/projects/edificios-albamar/01.webp'),

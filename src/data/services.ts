@@ -176,15 +176,15 @@ const rawServiceAreas: ServiceArea[] = [
         title: 'Anteproyecto y Asoleamiento',
         description:
           'Ajustamos orientación, profundidades de terraza y expresión volumétrica en diálogo con el entorno.',
-        image: '/media/projects/edificio-terrazas-de-cochoa/01.webp',
-        imageAlt: 'Edificio Terrazas de Cochoa',
+        image: '/media/projects/edificio-alto-lilenes/02.webp',
+        imageAlt: 'Edificio Alto Lilenes',
       },
       {
         number: '03',
         title: 'Permiso de Edificación',
         description:
           'Preparamos el expediente completo ante la Dirección de Obras Municipales cumpliendo OGUC y normativa local.',
-        image: '/media/projects/edificio-palmas-de-renaca/01.webp',
+        image: '/media/projects/edificio-palmas-de-renaca/04.webp',
         imageAlt: 'Edificio Palmas de Reñaca',
       },
       {
@@ -208,7 +208,7 @@ const rawServiceAreas: ServiceArea[] = [
       {
         question: '¿Tienen experiencia en terrenos con pendiente fuerte en el borde costero?',
         answer:
-          'Sí. Gran parte de nuestros proyectos residenciales en Viña del Mar y Reñaca —como Albamar, Terrazas de Cochoa, La Foresta y Palmas de Reñaca— resuelven laderas complejas y ambiente marino.',
+          'Sí. Gran parte de nuestros proyectos residenciales en Viña del Mar y Reñaca —como Albamar, La Foresta y Palmas de Reñaca— resuelven laderas complejas y ambiente marino.',
       },
       {
         question: '¿También diseñan los halls de acceso y áreas comunes del edificio?',

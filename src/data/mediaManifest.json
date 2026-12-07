@@ -126,27 +126,13 @@
         "highRes": false
       }
     ],
-    "edificio-terrazas-de-cochoa": [
-      {
-        "src": "/media/projects/edificio-terrazas-de-cochoa/01.webp",
-        "width": 1200,
-        "height": 706,
-        "highRes": false
-      },
-      {
-        "src": "/media/projects/edificio-terrazas-de-cochoa/02.webp",
-        "width": 819,
-        "height": 1024,
-        "highRes": false
-      },
-      {
-        "src": "/media/projects/edificio-terrazas-de-cochoa/03.webp",
-        "width": 819,
-        "height": 1024,
-        "highRes": false
-      }
-    ],
     "edificio-la-foresta-i": [
+      {
+        "src": "/media/projects/edificio-la-foresta-i/04.webp",
+        "width": 1920,
+        "height": 1260,
+        "highRes": true
+      },
       {
         "src": "/media/projects/edificio-la-foresta-i/01.webp",
         "width": 1920,
@@ -163,12 +149,6 @@
         "src": "/media/projects/edificio-la-foresta-i/03.webp",
         "width": 1920,
         "height": 1272,
-        "highRes": true
-      },
-      {
-        "src": "/media/projects/edificio-la-foresta-i/04.webp",
-        "width": 1920,
-        "height": 1260,
         "highRes": true
       },
       {
@@ -224,19 +204,13 @@
       {
         "src": "/media/projects/edificios-albamar/04.webp",
         "width": 1920,
-        "height": 2881,
+        "height": 1280,
         "highRes": true
       },
       {
         "src": "/media/projects/edificios-albamar/05.webp",
         "width": 1920,
         "height": 1280,
-        "highRes": true
-      },
-      {
-        "src": "/media/projects/edificios-albamar/06.webp",
-        "width": 1920,
-        "height": 1393,
         "highRes": true
       },
       {
@@ -272,6 +246,12 @@
     ],
     "edificio-la-foresta-del-mar": [
       {
+        "src": "/media/projects/edificio-la-foresta-del-mar/05.webp",
+        "width": 1920,
+        "height": 708,
+        "highRes": false
+      },
+      {
         "src": "/media/projects/edificio-la-foresta-del-mar/01.webp",
         "width": 1920,
         "height": 2880,
@@ -293,12 +273,6 @@
         "src": "/media/projects/edificio-la-foresta-del-mar/04.webp",
         "width": 1276,
         "height": 831,
-        "highRes": false
-      },
-      {
-        "src": "/media/projects/edificio-la-foresta-del-mar/05.webp",
-        "width": 1920,
-        "height": 708,
         "highRes": false
       }
     ],
@@ -394,6 +368,12 @@
     ],
     "edificio-palmas-de-renaca": [
       {
+        "src": "/media/projects/edificio-palmas-de-renaca/04.webp",
+        "width": 1920,
+        "height": 1274,
+        "highRes": true
+      },
+      {
         "src": "/media/projects/edificio-palmas-de-renaca/01.webp",
         "width": 1920,
         "height": 2822,
@@ -409,12 +389,6 @@
         "src": "/media/projects/edificio-palmas-de-renaca/03.webp",
         "width": 1920,
         "height": 2868,
-        "highRes": true
-      },
-      {
-        "src": "/media/projects/edificio-palmas-de-renaca/04.webp",
-        "width": 1920,
-        "height": 1274,
         "highRes": true
       },
       {

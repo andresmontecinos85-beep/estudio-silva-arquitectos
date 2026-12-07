@@ -199,8 +199,8 @@ export function Navbar() {
           <p className="nav-drawer__cta-title">Hablemos sobre tu próximo proyecto</p>
           <div className="nav-drawer__cta-actions">
             <DualButton
-              label="Agendar reunión"
-              to="/contacto#agendar"
+              label="Habla con nosotros"
+              href={siteConfig.contact.whatsappHref}
               variant="dark"
               iconArrow
               fullWidth

@@ -19,7 +19,12 @@ export function CtaBanner({ title = 'Hablemos sobre tu próximo proyecto' }: Cta
         <div className="section-cta__content">
           <h2 className="u-h2">{title}</h2>
           <div className="section-cta__buttons">
-            <DualButton label="Agendar reunión" to="/contacto#agendar" variant="light" iconArrow />
+            <DualButton
+              label="Habla con nosotros"
+              href={siteConfig.contact.whatsappHref}
+              variant="light"
+              iconArrow
+            />
             <DualButton label="Conversar proyecto" to="/contacto#formulario" variant="glass" />
           </div>
         </div>

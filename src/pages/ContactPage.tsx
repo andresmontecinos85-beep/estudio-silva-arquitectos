@@ -1,5 +1,5 @@
 import { FormEvent, useState } from 'react';
-import { Globe, Instagram, Linkedin } from 'lucide-react';
+import { Instagram } from 'lucide-react';
 import { siteConfig } from '../data/siteConfig';
 import { DualButton } from '../components/DualButton';
 import { CtaBanner } from '../components/CtaBanner';
@@ -52,6 +52,15 @@ export function ContactPage() {
                   <span>{siteConfig.contact.phoneDisplay}</span>
                   <span className="u-underline-bar" />
                 </a>
+                <a
+                  href={siteConfig.contact.whatsappHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="u-underline-link"
+                >
+                  <span>WhatsApp · {siteConfig.contact.whatsappDisplay}</span>
+                  <span className="u-underline-bar" />
+                </a>
                 <p style={{ color: 'var(--ink-secondary)', marginTop: '0.25rem' }}>
                   {siteConfig.contact.address}
                 </p>
@@ -70,24 +79,6 @@ export function ContactPage() {
                 >
                   <Instagram size={18} strokeWidth={1.6} />
                 </a>
-                <a
-                  href={siteConfig.contact.socials.linkedin}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="social-square-btn"
-                  aria-label="LinkedIn"
-                >
-                  <Linkedin size={18} strokeWidth={1.6} />
-                </a>
-                <a
-                  href={siteConfig.contact.socials.behance}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="social-square-btn"
-                  aria-label="Sitio externo"
-                >
-                  <Globe size={18} strokeWidth={1.6} />
-                </a>
               </div>
             </div>
           </div>
@@ -96,12 +87,19 @@ export function ContactPage() {
             <p className="u-body-lg">
               ¿Prefieres coordinar una reunión presencial o por videollamada con nuestros socios?
             </p>
-            <DualButton
-              label="Llamar al estudio"
-              href={siteConfig.contact.phoneHref}
-              variant="dark"
-              iconArrow
-            />
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem' }}>
+              <DualButton
+                label="Habla con nosotros"
+                href={siteConfig.contact.whatsappHref}
+                variant="dark"
+                iconArrow
+              />
+              <DualButton
+                label="Llamar al estudio"
+                href={siteConfig.contact.phoneHref}
+                variant="outline-dark"
+              />
+            </div>
           </div>
 
           <form id="formulario" className="contacts-form" onSubmit={handleSubmit}>

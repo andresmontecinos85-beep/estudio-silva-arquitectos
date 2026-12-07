@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Globe, Instagram, Linkedin } from 'lucide-react';
+import { Instagram } from 'lucide-react';
 import { siteConfig } from '../data/siteConfig';
 import { serviceAreas } from '../data/services';
 import { DualButton } from './DualButton';
@@ -16,7 +16,15 @@ export function Footer() {
           <div className="footer-cta">
             <BrandLogo variant="light" />
             <h2 className="u-h2">Hablemos sobre tu próximo proyecto</h2>
-            <DualButton label="Solicitar propuesta" to="/contacto" variant="light" />
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem' }}>
+              <DualButton
+                label="Habla con nosotros"
+                href={siteConfig.contact.whatsappHref}
+                variant="light"
+                iconArrow
+              />
+              <DualButton label="Solicitar propuesta" to="/contacto" variant="glass" />
+            </div>
           </div>
 
           <div className="footer-cols">
@@ -67,6 +75,17 @@ export function Footer() {
                     <span className="u-underline-bar" />
                   </a>
                 </li>
+                <li>
+                  <a
+                    href={siteConfig.contact.whatsappHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="u-underline-link"
+                  >
+                    <span>WhatsApp · {siteConfig.contact.whatsappDisplay}</span>
+                    <span className="u-underline-bar" />
+                  </a>
+                </li>
               </ul>
             </div>
 
@@ -88,24 +107,6 @@ export function Footer() {
                   aria-label="Instagram Estudio Silva"
                 >
                   <Instagram size={18} strokeWidth={1.6} />
-                </a>
-                <a
-                  href={siteConfig.contact.socials.linkedin}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="social-square-btn social-square-btn--dark"
-                  aria-label="LinkedIn Estudio Silva"
-                >
-                  <Linkedin size={18} strokeWidth={1.6} />
-                </a>
-                <a
-                  href={siteConfig.contact.socials.behance}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="social-square-btn social-square-btn--dark"
-                  aria-label="Portafolio externo Estudio Silva"
-                >
-                  <Globe size={18} strokeWidth={1.6} />
                 </a>
               </div>
             </div>

@@ -1,5 +1,6 @@
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
 import { Navbar } from './components/Navbar';
+import { WhatsAppFloat } from './components/WhatsAppFloat';
 import { EditorialCursor } from './components/EditorialCursor';
 import { SmoothScrollProvider } from './components/SmoothScrollProvider';
 import { HomePage } from './pages/HomePage';
@@ -14,6 +15,7 @@ export default function App() {
       <SmoothScrollProvider>
         <EditorialCursor />
         <Navbar />
+        <WhatsAppFloat />
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/proyectos" element={<PortfolioPage />} />
