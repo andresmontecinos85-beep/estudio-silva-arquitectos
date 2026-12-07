@@ -250,7 +250,7 @@ export const projects: Project[] = [
     status: 'Construido',
     client: 'Grupo Gildemeister',
     area: '34.000 m² aprox.',
-    architects: 'P. Silva · N. Albayay',
+    architects: 'P. Silva',
     summary:
       'Sede corporativa de 34.000 m² en Las Condes con plantas libres eficientes, muro cortina de control solar y hall institucional de gran escala.',
     description: [
@@ -273,7 +273,7 @@ export const projects: Project[] = [
     status: 'Construido',
     client: 'Inmobiliaria Bezanilla',
     area: '8.000 m² aprox.',
-    architects: 'P. Silva · N. Albayay',
+    architects: 'P. Silva',
     summary:
       'Edificio de oficinas y servicios revestido en piedra natural con ritmo vertical de vanos vidriados y placa comercial en primer nivel.',
     description: [
@@ -296,7 +296,7 @@ export const projects: Project[] = [
     status: 'Construido',
     client: 'Inmobiliaria Ardac',
     area: '20.000 m² aprox.',
-    architects: 'N. Albayay · P. Silva',
+    architects: 'P. Silva',
     summary:
       'Torre hotelera ejecutiva de 20.000 m² en el distrito financiero de Las Condes con salones de eventos, restaurante y habitaciones panorámicas.',
     description: [
@@ -319,7 +319,7 @@ export const projects: Project[] = [
     status: 'Construido',
     client: 'GS1 Chile',
     area: 'Habilitación interior',
-    architects: 'P. Silva · N. Albayay',
+    architects: 'P. Silva',
     summary:
       'Arquitectura interior corporativa basada en transparencias acústicas, carpinterías a medida e iluminación integrada para trabajo colaborativo.',
     description: [
@@ -342,7 +342,7 @@ export const projects: Project[] = [
     status: 'Construido',
     client: 'Edificio Albamar',
     area: 'Hall residencial',
-    architects: 'P. Silva · N. Albayay',
+    architects: 'P. Silva',
     summary:
       'Diseño interior de acceso residencial que prolonga la estética blanca y luminosa de la arquitectura exterior hacia el recibo interior.',
     description: [
@@ -606,7 +606,7 @@ export const projects: Project[] = [
     status: 'Construidos',
     client: 'Grupo Pacífico Sur',
     area: '98.000 m² aprox.',
-    architects: 'P. Silva · N. Albayay',
+    architects: 'P. Silva',
     summary:
       'Complejos hoteleros, gastronómicos y de entretenimiento en tres ciudades del sur y extremo sur de Chile sumando 98.000 m² totales.',
     description: [
@@ -628,7 +628,7 @@ export const projects: Project[] = [
     status: 'Construido',
     client: 'Edificio Vespucio 100',
     area: 'Núcleo de circulaciones',
-    architects: 'P. Silva · N. Albayay',
+    architects: 'P. Silva',
     summary:
       'Renovación arquitectónica de hall de ascensores corporativos mediante revestimientos lineales, iluminación cenital y señalética integrada.',
     description: [
@@ -650,7 +650,7 @@ export const projects: Project[] = [
     status: 'Construido',
     client: 'Oficinas B&B',
     area: 'Habilitación corporativa',
-    architects: 'P. Silva · N. Albayay',
+    architects: 'P. Silva',
     summary:
       'Espacio de trabajo ejecutivo en Reñaca diseñado con maderas cálidas, divisiones acristaladas y equipamiento a medida.',
     description: [
@@ -672,7 +672,7 @@ export const projects: Project[] = [
     status: 'Construido',
     client: 'Banco Santander',
     area: 'Sucursal banca privada',
-    architects: 'P. Silva · N. Albayay',
+    architects: 'P. Silva',
     summary:
       'Sucursal de atención preferente ubicada en Torre Titanium La Portada, enfocada en privacidad acústica y materiales de alto estándar.',
     description: [
@@ -694,7 +694,7 @@ export const projects: Project[] = [
     status: 'Construido',
     client: 'ING Chile',
     area: 'Sucursal comercial',
-    architects: 'P. Silva · N. Albayay',
+    architects: 'P. Silva',
     summary:
       'Habilitación de sucursal financiera en Avenida Apoquindo con módulos de atención ágiles y clara identidad espacial.',
     description: [
@@ -716,7 +716,7 @@ export const projects: Project[] = [
     status: 'Construido',
     client: 'Grupo Gildemeister',
     area: 'Hall corporativo',
-    architects: 'P. Silva · N. Albayay',
+    architects: 'P. Silva',
     summary:
       'Vestíbulo principal de gran escala con revestimientos pétreos, luminarias lineales y control de acceso integrado a la arquitectura.',
     description: [
@@ -738,7 +738,7 @@ export const projects: Project[] = [
     status: 'Construido',
     client: 'Anglo American',
     area: 'Sala de directorio',
-    architects: 'P. Silva · N. Albayay',
+    architects: 'P. Silva',
     summary:
       'Diseño interior de sala de directorio ejecutiva con integración audiovisual invisible, acústica controlada y mesa monumental.',
     description: [

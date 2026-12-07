@@ -44,12 +44,12 @@ export const siteConfig = {
   foundedYear: 2015,
   copyrightYear: 2026,
   tagline: 'Arquitectura y Diseño Integral',
-  heroHeadline: 'Llevamos tus proyectos de arquitectura desde la idea hasta la obra construida',
+  heroHeadline: 'Desde la idea hasta la obra construida. Tu proyecto lo hacemos realidad.',
   manifesto:
     'Desde el año 2015 nos hemos dedicado al desarrollo integral de proyectos de Arquitectura y Diseño en las más diversas áreas. Somos profesionales con vasta experiencia, enriquecida con un perfil común de servicio y que, sumado a la búsqueda de nuevas tendencias, nos hemos mantenido en la vanguardia de nuestro quehacer.',
   quote: {
     text: '«La arquitectura es un diálogo constante entre el territorio, el programa y las personas que habitan cada espacio.»',
-    author: 'Patricio Silva P., Nelson Albayay G. & Ricardo Hernández S. — Socios Directores',
+    author: 'Patricio Silva P. & Ricardo Hernández S. — Socios Directores',
     thumb: assetUrl('/media/studio/team.webp'),
   },
   contact: {
@@ -115,7 +115,7 @@ export const siteConfig = {
   teamGroups: [
     {
       role: 'Arquitectos Socios',
-      members: ['Patricio Silva P.', 'Nelson Albayay G.', 'Ricardo Hernández S.'],
+      members: ['Patricio Silva P.', 'Ricardo Hernández S.'],
     },
     {
       role: 'Arquitecto y Diseñador',
