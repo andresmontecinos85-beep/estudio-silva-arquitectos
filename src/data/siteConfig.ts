@@ -104,7 +104,7 @@ export const siteConfig = {
     },
   ] satisfies HeroSlide[],
   stats: [
-    { value: 36, suffix: '+', label: 'Proyectos y obras desarrolladas' },
+    { value: 38, suffix: '+', label: 'Proyectos y obras desarrolladas' },
     { value: 500, suffix: 'K+', label: 'm² proyectados y construidos' },
     { value: 10, suffix: '+', label: 'Años como Estudio Silva' },
     { value: 6, suffix: '', label: 'Áreas de especialidad' },

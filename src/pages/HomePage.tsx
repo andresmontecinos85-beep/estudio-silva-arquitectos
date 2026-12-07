@@ -158,7 +158,7 @@ export function HomePage() {
             style={{ transitionDelay: heroReady ? '200ms' : '0ms' }}
           >
             <div>
-              <div>36+ OBRAS Y PROYECTOS</div>
+              <div>38+ OBRAS Y PROYECTOS</div>
               <div>500.000+ M² PROYECTADOS</div>
             </div>
 

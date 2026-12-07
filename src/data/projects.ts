@@ -22,7 +22,7 @@ export interface Project {
   order: number;
   /** Si aparece en la grilla de Proyectos Destacados de la portada */
   featured: boolean;
-  /** Orden especifico en la portada (1..12) */
+  /** Orden especifico en la portada (1..15) */
   featuredOrder?: number;
   title: string;
   category: ProjectCategory;
@@ -76,6 +76,75 @@ function getCover(slug: string, index = 0): string {
  * `featured`, `featuredOrder` y `order`.
  */
 export const projects: Project[] = [
+  {
+    slug: 'centro-comercial-boulevard-dunas',
+    order: 1,
+    featured: true,
+    featuredOrder: 1,
+    title: 'Centro Comercial Boulevard Dunas',
+    category: 'centros-comerciales',
+    categoryLabel: 'Centros Comerciales',
+    location: 'Reñaca · Concón, Viña del Mar',
+    year: '2026',
+    status: 'Proyecto',
+    client: 'Desarrollo Inmobiliario',
+    area: 'Boulevard comercial y áreas verdes',
+    architects: 'Estudio Silva Arquitectos',
+    summary:
+      'Boulevard comercial y gastronómico a cielo abierto que articula locales vidriados, terrazas sombreadas y un parque urbano peatonal en el borde costero.',
+    description: [
+      'Concebido como un nuevo punto de encuentro urbano y comercial, Boulevard Dunas organiza su programa en dos niveles de volúmenes blancos, revestimientos de madera vertical y amplias vitrinas abiertas hacia recorridos peatonales arbolados.',
+      'El diseño prioriza la escala humana y la relación con el paisaje exterior, integrando plazas de permanencia, terrazas gastronómicas y circulaciones protegidas que conectan de manera fluida el comercio con su entorno residencial y corporativo.',
+    ],
+    coverImage: getCover('centro-comercial-boulevard-dunas'),
+    gallery: getGallery('centro-comercial-boulevard-dunas'),
+  },
+  {
+    slug: 'centro-comercial-trama',
+    order: 2,
+    featured: true,
+    featuredOrder: 2,
+    title: 'Centro Comercial Trama',
+    category: 'centros-comerciales',
+    categoryLabel: 'Centros Comerciales',
+    location: 'Santiago',
+    year: '2026',
+    status: 'Proyecto',
+    client: 'Desarrollo Inmobiliario',
+    area: 'Centro comercial de dos niveles',
+    architects: 'Estudio Silva Arquitectos',
+    summary:
+      'Centro comercial contemporáneo de dos niveles definido por una trama rítmica de celosías de madera, volúmenes de ladrillo oscuro y terrazas gastronómicas.',
+    description: [
+      'Centro Comercial Trama propone una arquitectura de marcada identidad material, combinando pórticos en albañilería oscura, estructura metálica negra y un sistema modular de quiebresoles cálidos en segundo nivel con acentos cromáticos en terracota.',
+      'Las fachadas completamente vidriadas en primer piso activan las veredas y terrazas al aire libre, ordenando con claridad los accesos peatonales, el paisajismo perimetral y la plaza de estacionamientos adoquinada.',
+    ],
+    coverImage: getCover('centro-comercial-trama'),
+    gallery: getGallery('centro-comercial-trama'),
+  },
+  {
+    slug: 'edificio-nexo',
+    order: 3,
+    featured: true,
+    featuredOrder: 3,
+    title: 'Edificio Nexo',
+    category: 'oficinas',
+    categoryLabel: 'Oficinas',
+    location: 'Reñaca · Concón, Viña del Mar',
+    year: '2026',
+    status: 'Proyecto',
+    client: 'Desarrollo Inmobiliario',
+    area: 'Torre corporativa y zócalo comercial',
+    architects: 'Estudio Silva Arquitectos',
+    summary:
+      'Torre corporativa de oficinas de líneas contemporáneas con fachadas vidriadas de piso a cielo, desplazamientos volumétricos y un zócalo comercial activo.',
+    description: [
+      'Edificio Nexo articula plantas libres de oficinas en altura mediante volúmenes sutilmente desplazados y remates metálicos facetados que aportan ritmo, control solar y una silueta reconocible en el paisaje urbano.',
+      'En sus primeros niveles, la torre se abre a la ciudad a través de una placa comercial y gastronómica transparente vinculada a paseos peatonales, consolidando un polo mixto de trabajo y encuentro.',
+    ],
+    coverImage: getCover('edificio-nexo'),
+    gallery: getGallery('edificio-nexo'),
+  },
   {
     slug: 'centro-comercial-open-kennedy',
     order: 4,
