@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { siteConfig } from '../data/siteConfig';
+import { assetUrl } from '../utils/assetUrl';
 import { getFeaturedProjects } from '../data/projects';
 import { DualButton } from '../components/DualButton';
 import { ProjectMosaic } from '../components/ProjectMosaic';
@@ -143,12 +144,27 @@ export function HomePage() {
               <h1 className="u-h1">{siteConfig.heroHeadline}</h1>
             </div>
 
-            <div
-              className={`hero-actions rv-blur ${heroReady ? 'is-in' : ''}`}
-              style={{ transitionDelay: heroReady ? '120ms' : '0ms' }}
-            >
-              <DualButton label="Portafolio" to="/proyectos" variant="glass" />
-              <DualButton label="Iniciar proyecto" to="/contacto" variant="light" />
+            <div className="hero-right">
+              <div
+                className={`hero-isotipo rv-blur ${heroReady ? 'is-in' : ''}`}
+                style={{ transitionDelay: heroReady ? '80ms' : '0ms' }}
+              >
+                <img
+                  src={assetUrl('/media/brand/isotipo.webp')}
+                  alt="Isotipo Estudio Silva Arquitectos"
+                  width={132}
+                  height={132}
+                  decoding="async"
+                />
+              </div>
+
+              <div
+                className={`hero-actions rv-blur ${heroReady ? 'is-in' : ''}`}
+                style={{ transitionDelay: heroReady ? '140ms' : '0ms' }}
+              >
+                <DualButton label="Portafolio" to="/proyectos" variant="glass" />
+                <DualButton label="Iniciar proyecto" to="/contacto" variant="light" />
+              </div>
             </div>
           </div>
 

@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { BrandLogo } from './BrandLogo';
+import { assetUrl } from '../utils/assetUrl';
 
 interface HeroPreloaderProps {
   heroImage: string;
@@ -245,6 +246,13 @@ export function HeroPreloader({ heroImage, onReady }: HeroPreloaderProps) {
       </div>
 
       <div ref={brandRef} className="hero-pre__brand">
+        <img
+          src={assetUrl('/media/brand/isotipo.webp')}
+          alt=""
+          width={88}
+          height={88}
+          className="hero-pre__isotipo"
+        />
         <BrandLogo variant="light" />
       </div>
     </div>
