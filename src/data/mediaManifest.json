@@ -617,15 +617,15 @@
     "habilitacion-hall-acceso-edificio-albamar": [
       {
         "src": "/media/projects/habilitacion-hall-acceso-edificio-albamar/01.webp",
-        "width": 1920,
-        "height": 1080,
-        "highRes": false
+        "width": 1672,
+        "height": 941,
+        "highRes": true
       },
       {
         "src": "/media/projects/habilitacion-hall-acceso-edificio-albamar/02.webp",
-        "width": 1920,
-        "height": 1080,
-        "highRes": false
+        "width": 1672,
+        "height": 941,
+        "highRes": true
       }
     ],
     "habilitacion-hall-ascensores-edificio-vespucio-100": [

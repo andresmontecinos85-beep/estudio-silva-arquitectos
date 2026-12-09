@@ -52,7 +52,7 @@ export function Navbar() {
       <header className={`navbar ${isOnHero ? 'navbar--on-hero' : 'navbar--on-light'}`}>
         <div className="navbar__inner">
           <Link to="/" className="navbar__brand" aria-label={siteConfig.brandName}>
-            <BrandLogo variant={isOnHero ? 'light' : 'dark'} />
+            <BrandLogo variant={isOnHero ? 'light' : 'dark'} format="wordmark" />
           </Link>
 
           <div className="navbar__right">
