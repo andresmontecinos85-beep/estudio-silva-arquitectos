@@ -50,7 +50,7 @@
   left: 0;
   right: 0;
   z-index: var(--z-navbar);
-  padding: 1rem var(--container-padding-x);
+  padding: 0.5rem var(--container-padding-x);
   transition:
     background-color 320ms ease,
     border-color 320ms ease,
@@ -84,13 +84,13 @@
 .navbar__brand {
   display: inline-flex;
   align-items: center;
-  padding-block: 0.125rem;
+  padding-block: 0;
 }
 
 .navbar__isotipo {
   display: block;
-  width: clamp(44px, 4vw, 54px);
-  height: clamp(44px, 4vw, 54px);
+  width: 44px;
+  height: 44px;
   aspect-ratio: 1 / 1;
   object-fit: cover;
   border-radius: var(--radius-none);
@@ -603,23 +603,23 @@
 }
 
 .hero-right {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 1.25rem;
+  display: grid;
+  grid-template-columns: max-content;
+  justify-items: stretch;
+  gap: 0.95rem;
   flex-shrink: 0;
+  max-width: 100%;
 }
 
 @media (min-width: 960px) {
   .hero-right {
-    align-items: flex-end;
-    gap: 1.5rem;
+    gap: 1.15rem;
   }
 }
 
 .hero-logotipo {
-  width: clamp(240px, 28vw, 370px);
-  max-width: 100%;
+  width: 0;
+  min-width: 100%;
 }
 
 .hero-logotipo img {

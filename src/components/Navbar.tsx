@@ -56,8 +56,8 @@ export function Navbar() {
             <img
               src={assetUrl('/media/brand/isotipo.webp')}
               alt="Estudio Silva Arquitectos"
-              width={54}
-              height={54}
+              width={44}
+              height={44}
               decoding="async"
               className="navbar__isotipo"
             />
