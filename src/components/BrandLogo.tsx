@@ -68,8 +68,8 @@ export function BrandLogo({
     <img
       src={src}
       alt="Estudio Silva Arquitectos"
-      width={175}
-      height={31}
+      width={282}
+      height={24}
       decoding="async"
       className={classes}
     />

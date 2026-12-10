@@ -437,9 +437,9 @@
     "clinica-san-carlos-de-apoquindo": [
       {
         "src": "/media/projects/clinica-san-carlos-de-apoquindo/01.webp",
-        "width": 1280,
-        "height": 960,
-        "highRes": false
+        "width": 1448,
+        "height": 1086,
+        "highRes": true
       },
       {
         "src": "/media/projects/clinica-san-carlos-de-apoquindo/02.webp",
@@ -449,9 +449,9 @@
       },
       {
         "src": "/media/projects/clinica-san-carlos-de-apoquindo/03.webp",
-        "width": 553,
-        "height": 829,
-        "highRes": false
+        "width": 1025,
+        "height": 1535,
+        "highRes": true
       }
     ],
     "centro-medico-lira-85": [
@@ -577,41 +577,41 @@
     "casinos-hoteles-dreams-temuco-valdivia-y-punta-arenas": [
       {
         "src": "/media/projects/casinos-hoteles-dreams-temuco-valdivia-y-punta-arenas/01.webp",
-        "width": 1920,
-        "height": 1285,
-        "highRes": false
+        "width": 1533,
+        "height": 1026,
+        "highRes": true
       },
       {
         "src": "/media/projects/casinos-hoteles-dreams-temuco-valdivia-y-punta-arenas/02.webp",
-        "width": 1920,
-        "height": 1285,
-        "highRes": false
+        "width": 1637,
+        "height": 961,
+        "highRes": true
       },
       {
         "src": "/media/projects/casinos-hoteles-dreams-temuco-valdivia-y-punta-arenas/03.webp",
-        "width": 1200,
-        "height": 803,
-        "highRes": false
+        "width": 1533,
+        "height": 1026,
+        "highRes": true
       },
       {
         "src": "/media/projects/casinos-hoteles-dreams-temuco-valdivia-y-punta-arenas/04.webp",
-        "width": 438,
-        "height": 257,
-        "highRes": false
+        "width": 1533,
+        "height": 1026,
+        "highRes": true
       }
     ],
     "habilitacion-oficinas-gs1-chile": [
       {
         "src": "/media/projects/habilitacion-oficinas-gs1-chile/01.webp",
-        "width": 1920,
-        "height": 1080,
-        "highRes": false
+        "width": 1672,
+        "height": 941,
+        "highRes": true
       },
       {
         "src": "/media/projects/habilitacion-oficinas-gs1-chile/02.webp",
-        "width": 1920,
-        "height": 1080,
-        "highRes": false
+        "width": 1672,
+        "height": 941,
+        "highRes": true
       }
     ],
     "habilitacion-hall-acceso-edificio-albamar": [
@@ -631,97 +631,97 @@
     "habilitacion-hall-ascensores-edificio-vespucio-100": [
       {
         "src": "/media/projects/habilitacion-hall-ascensores-edificio-vespucio-100/01.webp",
-        "width": 1567,
-        "height": 881,
-        "highRes": false
+        "width": 1672,
+        "height": 940,
+        "highRes": true
       },
       {
         "src": "/media/projects/habilitacion-hall-ascensores-edificio-vespucio-100/02.webp",
-        "width": 1566,
-        "height": 881,
-        "highRes": false
+        "width": 1672,
+        "height": 941,
+        "highRes": true
       }
     ],
     "habilitacion-oficinas-corporativas-b-b": [
       {
         "src": "/media/projects/habilitacion-oficinas-corporativas-b-b/01.webp",
-        "width": 909,
-        "height": 511,
-        "highRes": false
+        "width": 1672,
+        "height": 941,
+        "highRes": true
       },
       {
         "src": "/media/projects/habilitacion-oficinas-corporativas-b-b/02.webp",
-        "width": 698,
-        "height": 512,
-        "highRes": false
+        "width": 1464,
+        "height": 1074,
+        "highRes": true
       },
       {
         "src": "/media/projects/habilitacion-oficinas-corporativas-b-b/03.webp",
-        "width": 825,
-        "height": 498,
-        "highRes": false
+        "width": 1535,
+        "height": 1024,
+        "highRes": true
       },
       {
         "src": "/media/projects/habilitacion-oficinas-corporativas-b-b/04.webp",
-        "width": 766,
-        "height": 511,
-        "highRes": false
+        "width": 1614,
+        "height": 974,
+        "highRes": true
       }
     ],
     "habilitacion-sucursal-prime-santander-titanium": [
       {
         "src": "/media/projects/habilitacion-sucursal-prime-santander-titanium/01.webp",
-        "width": 1258,
-        "height": 839,
-        "highRes": false
+        "width": 1536,
+        "height": 1024,
+        "highRes": true
       },
       {
         "src": "/media/projects/habilitacion-sucursal-prime-santander-titanium/02.webp",
-        "width": 1267,
-        "height": 845,
-        "highRes": false
+        "width": 1536,
+        "height": 1024,
+        "highRes": true
       }
     ],
     "habilitacion-sucursal-ing-apoquindo": [
       {
         "src": "/media/projects/habilitacion-sucursal-ing-apoquindo/01.webp",
-        "width": 1586,
-        "height": 891,
-        "highRes": false
+        "width": 1673,
+        "height": 940,
+        "highRes": true
       },
       {
         "src": "/media/projects/habilitacion-sucursal-ing-apoquindo/02.webp",
-        "width": 1586,
-        "height": 824,
-        "highRes": false
+        "width": 1740,
+        "height": 904,
+        "highRes": true
       }
     ],
     "hall-acceso-edificio-minvest": [
       {
         "src": "/media/projects/hall-acceso-edificio-minvest/01.webp",
-        "width": 1024,
-        "height": 768,
-        "highRes": false
+        "width": 1448,
+        "height": 1086,
+        "highRes": true
       },
       {
         "src": "/media/projects/hall-acceso-edificio-minvest/02.webp",
-        "width": 1024,
-        "height": 768,
-        "highRes": false
+        "width": 1448,
+        "height": 1086,
+        "highRes": true
       },
       {
         "src": "/media/projects/hall-acceso-edificio-minvest/03.webp",
-        "width": 842,
-        "height": 1876,
-        "highRes": false
+        "width": 840,
+        "height": 1871,
+        "highRes": true
       }
     ],
     "habilitacion-sala-de-reuniones-anglo-american": [
       {
         "src": "/media/projects/habilitacion-sala-de-reuniones-anglo-american/01.webp",
-        "width": 1920,
-        "height": 1129,
-        "highRes": false
+        "width": 1637,
+        "height": 961,
+        "highRes": true
       }
     ],
     "centro-comercial-boulevard-dunas": [

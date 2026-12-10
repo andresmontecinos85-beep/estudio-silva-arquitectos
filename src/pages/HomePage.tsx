@@ -146,14 +146,14 @@ export function HomePage() {
 
             <div className="hero-right">
               <div
-                className={`hero-isotipo rv-blur ${heroReady ? 'is-in' : ''}`}
+                className={`hero-logotipo rv-blur ${heroReady ? 'is-in' : ''}`}
                 style={{ transitionDelay: heroReady ? '80ms' : '0ms' }}
               >
                 <img
-                  src={assetUrl('/media/brand/isotipo.webp')}
-                  alt="Isotipo Estudio Silva Arquitectos"
-                  width={132}
-                  height={132}
+                  src={assetUrl('/media/brand/logotipo-light.webp')}
+                  alt="Estudio Silva Arquitectos"
+                  width={370}
+                  height={31}
                   decoding="async"
                 />
               </div>

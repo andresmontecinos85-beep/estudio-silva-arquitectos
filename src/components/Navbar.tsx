@@ -5,6 +5,7 @@ import { BrandLogo } from './BrandLogo';
 import { DualButton } from './DualButton';
 import { serviceAreas } from '../data/services';
 import { siteConfig } from '../data/siteConfig';
+import { assetUrl } from '../utils/assetUrl';
 
 export function Navbar() {
   const location = useLocation();
@@ -52,7 +53,14 @@ export function Navbar() {
       <header className={`navbar ${isOnHero ? 'navbar--on-hero' : 'navbar--on-light'}`}>
         <div className="navbar__inner">
           <Link to="/" className="navbar__brand" aria-label={siteConfig.brandName}>
-            <BrandLogo variant={isOnHero ? 'light' : 'dark'} format="wordmark" />
+            <img
+              src={assetUrl('/media/brand/isotipo.webp')}
+              alt="Estudio Silva Arquitectos"
+              width={54}
+              height={54}
+              decoding="async"
+              className="navbar__isotipo"
+            />
           </Link>
 
           <div className="navbar__right">
