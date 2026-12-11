@@ -471,15 +471,21 @@
     "centro-ciencias-biologicas": [
       {
         "src": "/media/projects/centro-ciencias-biologicas/01.webp",
-        "width": 284,
-        "height": 346,
-        "highRes": false
+        "width": 1448,
+        "height": 1086,
+        "highRes": true
       },
       {
         "src": "/media/projects/centro-ciencias-biologicas/02.webp",
-        "width": 244,
-        "height": 419,
-        "highRes": false
+        "width": 1538,
+        "height": 1023,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/centro-ciencias-biologicas/03.webp",
+        "width": 1448,
+        "height": 1086,
+        "highRes": true
       }
     ],
     "edificio-corporativo-minvest": [
