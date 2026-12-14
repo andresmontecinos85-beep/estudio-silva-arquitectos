@@ -1,0 +1,20 @@
+name = "esa-control"
+main = "src/index.js"
+compatibility_date = "2026-04-01"
+
+[vars]
+SITE_URL = "https://estudiosilvarq.cl"
+
+[observability]
+enabled = true
+
+[observability.logs]
+enabled = true
+invocation_logs = true
+
+[observability.traces]
+enabled = true
+
+[[kv_namespaces]]
+binding = "SITE_STATUS"
+id = "0d8d2a4cef354a2eab4b8282e9b7e093"

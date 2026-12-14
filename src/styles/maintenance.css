@@ -1,0 +1,149 @@
+/* Pantalla de verificación inicial y modo mantenimiento — Estudio Silva Arquitectos */
+
+.site-status-checking {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: grid;
+  place-items: center;
+  background-color: var(--ground-dark);
+}
+
+.site-status-checking__bar {
+  width: 64px;
+  height: 2px;
+  background-color: rgba(234, 230, 222, 0.16);
+  position: relative;
+  overflow: hidden;
+}
+
+.site-status-checking__bar::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  width: 40%;
+  background-color: var(--cream-ink);
+  animation: siteStatusSlide 1.1s var(--ease-editorial) infinite;
+}
+
+@keyframes siteStatusSlide {
+  0% {
+    transform: translateX(-110%);
+  }
+  100% {
+    transform: translateX(260%);
+  }
+}
+
+.maintenance-shell {
+  position: relative;
+  min-height: 100svh;
+  width: 100%;
+  background-color: var(--ground-dark);
+  color: var(--cream-ink);
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  padding: clamp(1.5rem, 4vw, 3.5rem);
+  overflow: hidden;
+}
+
+.maintenance-grid {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(to right, rgba(234, 230, 222, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(234, 230, 222, 0.045) 1px, transparent 1px);
+  background-size: clamp(56px, 8vw, 112px) clamp(56px, 8vw, 112px);
+  mask-image: radial-gradient(circle at 50% 45%, rgba(0, 0, 0, 0.72), transparent 82%);
+  -webkit-mask-image: radial-gradient(circle at 50% 45%, rgba(0, 0, 0, 0.72), transparent 82%);
+}
+
+.maintenance-frame {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 960px;
+  min-height: calc(100svh - 2 * clamp(1.5rem, 4vw, 3.5rem));
+  border: 1px solid rgba(234, 230, 222, 0.12);
+  padding: clamp(1.75rem, 5vw, 4rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: clamp(2.5rem, 6vw, 4.5rem);
+  background: linear-gradient(
+    180deg,
+    rgba(20, 20, 19, 0.78) 0%,
+    rgba(11, 11, 10, 0.92) 100%
+  );
+}
+
+.maintenance-header {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.maintenance-logo {
+  height: clamp(1.25rem, 2vw, 1.65rem);
+  width: auto;
+  object-fit: contain;
+}
+
+.maintenance-content {
+  max-width: 620px;
+}
+
+.maintenance-rule {
+  position: relative;
+  width: 100%;
+  max-width: 160px;
+  height: 1px;
+  background-color: rgba(234, 230, 222, 0.18);
+  margin-bottom: 1.5rem;
+}
+
+.maintenance-rule__accent {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 36px;
+  height: 1px;
+  background-color: var(--brand-red);
+}
+
+.maintenance-eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--cream-muted);
+  margin-bottom: 1rem;
+}
+
+.maintenance-title {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(2rem, 4.4vw, 3.5rem);
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  color: var(--cream-ink);
+  margin-bottom: 1.25rem;
+}
+
+.maintenance-message {
+  font-family: var(--font-sans);
+  font-size: clamp(1rem, 1.3vw, 1.125rem);
+  line-height: 1.65;
+  color: var(--cream-muted);
+}
+
+.maintenance-footer {
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(234, 230, 222, 0.1);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  color: rgba(234, 230, 222, 0.48);
+}
