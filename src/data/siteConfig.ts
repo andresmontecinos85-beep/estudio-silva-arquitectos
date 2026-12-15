@@ -50,7 +50,6 @@ export const siteConfig = {
   quote: {
     text: '«La arquitectura es un diálogo constante entre el territorio, el programa y las personas que habitan cada espacio.»',
     author: 'Patricio Silva P. & Ricardo Hernández S. — Socios Directores',
-    thumb: assetUrl('/media/studio/team.webp'),
   },
   contact: {
     address: 'Cerro El Plomo 5931 Of. 1014, Las Condes, Santiago, Chile',
@@ -111,7 +110,7 @@ export const siteConfig = {
   ] satisfies StatItem[],
   teamPhoto: {
     ...mediaManifest.studio.team,
-    src: assetUrl(mediaManifest.studio.team.src),
+    src: assetUrl(`${mediaManifest.studio.team.src}?v=11064d2d`),
   },
   teamGroups: [
     {

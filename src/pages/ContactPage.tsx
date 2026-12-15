@@ -30,7 +30,9 @@ export function ContactPage() {
 
           <div className="contacts-quote-block">
             <img
-              src={siteConfig.quote.thumb}
+              src={siteConfig.teamPhoto.src}
+              width={siteConfig.teamPhoto.width}
+              height={siteConfig.teamPhoto.height}
               alt="Equipo Estudio Silva Arquitectos"
               className="contacts-quote-thumb"
             />

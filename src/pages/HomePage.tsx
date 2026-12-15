@@ -257,6 +257,8 @@ export function HomePage() {
             <div className="team-photo-wrap">
               <img
                 src={siteConfig.teamPhoto.src}
+                width={siteConfig.teamPhoto.width}
+                height={siteConfig.teamPhoto.height}
                 alt="Equipo de Estudio Silva Arquitectos"
                 loading="lazy"
               />
