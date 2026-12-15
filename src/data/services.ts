@@ -22,7 +22,6 @@ export interface ServiceArea {
   shortTitle: string;
   subtitle: string;
   heroImage: string;
-  carouselImage: string;
   deliverablesTitle: string;
   deliverables: DeliverableItem[];
   processTitle: string;
@@ -39,7 +38,6 @@ const rawServiceAreas: ServiceArea[] = [
     subtitle:
       'Infraestructura comercial de gran escala, strip centers y polos gastronómicos pensados para maximizar flujo, visibilidad e integración urbana.',
     heroImage: '/media/projects/centro-comercial-open-kennedy/01.webp',
-    carouselImage: '/media/projects/centro-comercial-open-kennedy/01.webp',
     deliverablesTitle: 'Nuestro servicio en Centros Comerciales incluye',
     deliverables: [
       {
@@ -137,7 +135,6 @@ const rawServiceAreas: ServiceArea[] = [
     subtitle:
       'Torres residenciales y conjuntos habitacionales en altura diseñados con énfasis en luz natural, vistas panorámicas y eficiencia inmobiliaria.',
     heroImage: '/media/projects/edificios-albamar/01.webp',
-    carouselImage: '/media/projects/edificios-albamar/02.webp',
     deliverablesTitle: 'Nuestro servicio en Edificios de Viviendas incluye',
     deliverables: [
       {
@@ -235,7 +232,6 @@ const rawServiceAreas: ServiceArea[] = [
     subtitle:
       'Clínicas, centros médicos ambulatorios y edificios de investigación biomédica diseñados con precisión clínica y calidez humana.',
     heroImage: '/media/projects/clinica-san-carlos-de-apoquindo/01.webp',
-    carouselImage: '/media/projects/clinica-san-carlos-de-apoquindo/01.webp',
     deliverablesTitle: 'Nuestro servicio en Arquitectura de Salud incluye',
     deliverables: [
       {
@@ -333,7 +329,6 @@ const rawServiceAreas: ServiceArea[] = [
     subtitle:
       'Sedes corporativas e inmobiliarias de oficinas de planta libre con envolventes eficientes, confort lumínico e identidad institucional.',
     heroImage: '/media/projects/edificio-corporativo-minvest/01.webp',
-    carouselImage: '/media/projects/edificio-corporativo-minvest/01.webp',
     deliverablesTitle: 'Nuestro servicio en Edificios Corporativos incluye',
     deliverables: [
       {
@@ -431,7 +426,6 @@ const rawServiceAreas: ServiceArea[] = [
     subtitle:
       'Infraestructura hotelera ejecutiva y complejos turísticos de entretenimiento diseñados para ofrecer hospitalidad memorable y operación eficiente.',
     heroImage: '/media/projects/hotel-best-western-premier-las-condes/01.webp',
-    carouselImage: '/media/projects/hotel-best-western-premier-las-condes/01.webp',
     deliverablesTitle: 'Nuestro servicio en Hoteles & Entretenimiento incluye',
     deliverables: [
       {
@@ -529,7 +523,6 @@ const rawServiceAreas: ServiceArea[] = [
     subtitle:
       'Habilitaciones corporativas, sucursales bancarias, salas de directorio y halls de acceso resueltos al milímetro en materialidad, acústica y luz.',
     heroImage: '/media/projects/habilitacion-oficinas-gs1-chile/01.webp',
-    carouselImage: '/media/projects/habilitacion-oficinas-gs1-chile/01.webp',
     deliverablesTitle: 'Nuestro servicio en Habilitaciones & Interiorismo incluye',
     deliverables: [
       {
@@ -624,7 +617,6 @@ const rawServiceAreas: ServiceArea[] = [
 export const serviceAreas: ServiceArea[] = rawServiceAreas.map((area) => ({
   ...area,
   heroImage: assetUrl(area.heroImage),
-  carouselImage: assetUrl(area.carouselImage),
   processSteps: area.processSteps.map((step) => ({
     ...step,
     image: assetUrl(step.image),

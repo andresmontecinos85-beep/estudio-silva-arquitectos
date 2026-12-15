@@ -7,7 +7,6 @@ import { assetUrl } from '../utils/assetUrl';
 import { getFeaturedProjects } from '../data/projects';
 import { DualButton } from '../components/DualButton';
 import { ProjectMosaic } from '../components/ProjectMosaic';
-import { ServicesCarousel3D } from '../components/ServicesCarousel3D';
 import { SplitAccordionSection } from '../components/SplitAccordionSection';
 import { CtaBanner } from '../components/CtaBanner';
 import { FaqSection } from '../components/FaqSection';
@@ -228,21 +227,7 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* 3. SERVICES 3D CAROUSEL */}
-      <section className="section-services">
-        <div className="section-header-center">
-          <p className="u-eyebrow" style={{ marginBottom: '0.75rem' }}>
-            Áreas de especialidad
-          </p>
-          <h2 className="u-h2">
-            Diseñamos arquitectura que responde al territorio, al programa y al valor de cada obra
-          </h2>
-        </div>
-
-        <ServicesCarousel3D />
-      </section>
-
-      {/* 4. STUDIO INTRO, STATS & TEAM */}
+      {/* 3. STUDIO INTRO, STATS & TEAM */}
       <section id="estudio" className="section-about">
         <div className="container-wide">
           <div className="about-manifesto">
@@ -298,20 +283,20 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* 5. WHY WORK WITH US (50/50 SPLIT) */}
+      {/* 4. WHY WORK WITH US (50/50 SPLIT) */}
       <SplitAccordionSection
         eyebrow="Metodología"
         heading="¿Por qué trabajar con nosotros?"
         items={siteConfig.advantages}
       />
 
-      {/* 6. MID-PAGE CTA BANNER */}
+      {/* 5. MID-PAGE CTA BANNER */}
       <CtaBanner />
 
-      {/* 7. FAQ */}
+      {/* 6. FAQ */}
       <FaqSection items={siteConfig.homeFaqs} />
 
-      {/* 8. FOOTER */}
+      {/* 7. FOOTER */}
       <Footer />
     </main>
   );
