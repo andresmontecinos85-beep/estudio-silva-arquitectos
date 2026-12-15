@@ -867,6 +867,196 @@
         "height": 1086,
         "highRes": true
       }
+    ],
+    "tiendas-sodimac": [
+      {
+        "src": "/media/projects/tiendas-sodimac/01.webp",
+        "width": 1657,
+        "height": 949,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/tiendas-sodimac/02.webp",
+        "width": 1448,
+        "height": 1086,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/tiendas-sodimac/03.webp",
+        "width": 1673,
+        "height": 940,
+        "highRes": true
+      }
+    ],
+    "ikea-open-kennedy": [
+      {
+        "src": "/media/projects/ikea-open-kennedy/01.webp",
+        "width": 1447,
+        "height": 1087,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/ikea-open-kennedy/02.webp",
+        "width": 1086,
+        "height": 1448,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/ikea-open-kennedy/03.webp",
+        "width": 1448,
+        "height": 1086,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/ikea-open-kennedy/04.webp",
+        "width": 1086,
+        "height": 1448,
+        "highRes": true
+      }
+    ],
+    "edificio-terrazas-de-cochoa": [
+      {
+        "src": "/media/projects/edificio-terrazas-de-cochoa/01.webp",
+        "width": 1635,
+        "height": 962,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-terrazas-de-cochoa/02.webp",
+        "width": 1122,
+        "height": 1402,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-terrazas-de-cochoa/03.webp",
+        "width": 1098,
+        "height": 1433,
+        "highRes": true
+      }
+    ],
+    "edificio-arboleda": [
+      {
+        "src": "/media/projects/edificio-arboleda/01.webp",
+        "width": 1672,
+        "height": 941,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-arboleda/02.webp",
+        "width": 1672,
+        "height": 940,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-arboleda/03.webp",
+        "width": 1672,
+        "height": 941,
+        "highRes": true
+      }
+    ],
+    "casa-angulo-i": [
+      {
+        "src": "/media/projects/casa-angulo-i/01.webp",
+        "width": 1771,
+        "height": 888,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/casa-angulo-i/02.webp",
+        "width": 1512,
+        "height": 1040,
+        "highRes": true
+      }
+    ],
+    "casa-angulo-ii": [
+      {
+        "src": "/media/projects/casa-angulo-ii/01.webp",
+        "width": 1708,
+        "height": 920,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/casa-angulo-ii/02.webp",
+        "width": 1749,
+        "height": 899,
+        "highRes": true
+      }
+    ],
+    "casa-mirador-del-lago": [
+      {
+        "src": "/media/projects/casa-mirador-del-lago/01.webp",
+        "width": 1771,
+        "height": 888,
+        "highRes": true
+      }
+    ],
+    "casa-rinimapu": [
+      {
+        "src": "/media/projects/casa-rinimapu/01.webp",
+        "width": 1671,
+        "height": 941,
+        "highRes": true
+      }
+    ],
+    "talleres-bss-primaria": [
+      {
+        "src": "/media/projects/talleres-bss-primaria/01.webp",
+        "width": 1672,
+        "height": 941,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/talleres-bss-primaria/02.webp",
+        "width": 1672,
+        "height": 941,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/talleres-bss-primaria/03.webp",
+        "width": 1672,
+        "height": 941,
+        "highRes": true
+      }
+    ],
+    "talleres-d-layout": [
+      {
+        "src": "/media/projects/talleres-d-layout/01.webp",
+        "width": 1672,
+        "height": 941,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/talleres-d-layout/02.webp",
+        "width": 1672,
+        "height": 941,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/talleres-d-layout/03.webp",
+        "width": 1672,
+        "height": 941,
+        "highRes": true
+      }
+    ],
+    "bodega-robotizada-lo-espejo": [
+      {
+        "src": "/media/projects/bodega-robotizada-lo-espejo/01.webp",
+        "width": 1447,
+        "height": 1087,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/bodega-robotizada-lo-espejo/02.webp",
+        "width": 1086,
+        "height": 1448,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/bodega-robotizada-lo-espejo/03.webp",
+        "width": 1086,
+        "height": 1448,
+        "highRes": true
+      }
     ]
   },
   "studio": {

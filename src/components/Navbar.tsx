@@ -20,8 +20,11 @@ export function Navbar() {
     location.pathname.startsWith('/servicios/');
 
   useEffect(() => {
+    const projectHero = document.querySelector<HTMLElement>('.project-hero-full');
     const checkScroll = () => {
-      const threshold = hasDarkHero ? Math.max(window.innerHeight * 0.68, 360) : 10;
+      const threshold = projectHero
+        ? projectHero.offsetHeight - 64
+        : hasDarkHero ? Math.max(window.innerHeight * 0.68, 360) : 10;
       setScrolledPastHero(window.scrollY > threshold);
     };
 

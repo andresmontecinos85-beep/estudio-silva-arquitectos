@@ -14,9 +14,13 @@ interface ProjectMosaicProps {
  * Replica el patron ritmico de Bloom3D: bloques de 5 tarjetas alternando
  * fila de 2 panoramicas (span 3) y fila de 3 cuadradas/verticales (span 2).
  */
-function getTileSpanClass(index: number): string {
-  const posInBlock = index % 5;
-  return posInBlock < 2 ? 'mosaic-tile--wide' : 'mosaic-tile--third';
+function getTileSpanClass(index: number, count: number): string {
+  // Completar la última fila incluso con filtros de 3, 4 o 6 obras.
+  const tail = count % 5;
+  if (tail === 1 && count > 1 && index >= count - 6) return 'mosaic-tile--third';
+  if (tail === 3 && index >= count - 3) return 'mosaic-tile--third';
+  if (tail === 4 && index >= count - 4) return 'mosaic-tile--wide';
+  return index % 5 < 2 ? 'mosaic-tile--wide' : 'mosaic-tile--third';
 }
 
 export function ProjectMosaic({ projects }: ProjectMosaicProps) {
@@ -61,7 +65,7 @@ export function ProjectMosaic({ projects }: ProjectMosaicProps) {
         <Link
           key={project.slug}
           to={`/proyectos/${project.slug}`}
-          className={`mosaic-tile ${getTileSpanClass(index)}`}
+          className={`mosaic-tile ${getTileSpanClass(index, projects.length)}`}
         >
           <img
             src={project.coverImage}

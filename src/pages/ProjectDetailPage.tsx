@@ -44,9 +44,16 @@ export function ProjectDetailPage() {
   const heroMedia = project.gallery[0];
   const restGallery = project.gallery.slice(1);
   const { prev, next } = getAdjacentProjects(project.slug);
+  const details = [
+    ['Año / Estado', [project.status, project.year].filter(Boolean).join(' · ')],
+    ['Ubicación', project.location],
+    ['Mandante', project.client],
+    ['Superficie', project.area],
+    ['Arquitectos', project.architects],
+  ].filter(([, value]) => value);
 
   return (
-    <main ref={galleryRef}>
+    <main className="project-detail" ref={galleryRef}>
       {/* Full-bleed clickable Hero (PhotoSwipe) */}
       {heroMedia && (
         <a
@@ -57,7 +64,12 @@ export function ProjectDetailPage() {
           className="project-hero-full"
           aria-label={`Ampliar fotografía principal de ${project.title}`}
         >
-          <img src={heroMedia.src} alt={`${project.title} — vista principal`} />
+          <img
+            src={heroMedia.src}
+            width={heroMedia.width}
+            height={heroMedia.height}
+            alt={`${project.title} — vista principal`}
+          />
           <span className="project-hero-badge">Ver en pantalla completa ({project.gallery.length})</span>
         </a>
       )}
@@ -77,30 +89,14 @@ export function ProjectDetailPage() {
 
             <h1 className="u-h1">{project.title}</h1>
 
-            <div className="project-meta-table">
-              <div className="project-meta-row">
-                <span className="project-meta-label">Año / Estado</span>
-                <span>
-                  {project.status} · {project.year}
-                </span>
-              </div>
-              <div className="project-meta-row">
-                <span className="project-meta-label">Ubicación</span>
-                <span>{project.location}</span>
-              </div>
-              <div className="project-meta-row">
-                <span className="project-meta-label">Mandante</span>
-                <span>{project.client}</span>
-              </div>
-              <div className="project-meta-row">
-                <span className="project-meta-label">Superficie</span>
-                <span>{project.area}</span>
-              </div>
-              <div className="project-meta-row">
-                <span className="project-meta-label">Arquitectos</span>
-                <span>{project.architects}</span>
-              </div>
-            </div>
+            <dl className="project-meta-table">
+              {details.map(([label, value]) => (
+                <div className="project-meta-row" key={label}>
+                  <dt className="project-meta-label">{label}</dt>
+                  <dd>{value}</dd>
+                </div>
+              ))}
+            </dl>
           </div>
 
           <div className="project-story">
@@ -109,6 +105,14 @@ export function ProjectDetailPage() {
             </p>
             {project.description.map((paragraph, idx) => (
               <p key={idx}>{paragraph}</p>
+            ))}
+            {project.storeGroups?.map(({ label, locations }) => (
+              <section className="project-locations" key={label}>
+                <h2 className="u-h3">{label} <span>({locations.length})</span></h2>
+                <ul>
+                  {locations.map((location) => <li key={location}>{location}</li>)}
+                </ul>
+              </section>
             ))}
           </div>
         </div>
@@ -125,10 +129,13 @@ export function ProjectDetailPage() {
               data-pswp-width={img.width}
               data-pswp-height={img.height}
               className="project-gallery-item"
+              style={{ maxWidth: `min(${img.width}px, ${88 * img.width / img.height}vh)` }}
               aria-label={`Ampliar imagen ${idx + 2} de ${project.title}`}
             >
               <img
                 src={img.src}
+                width={img.width}
+                height={img.height}
                 alt={`${project.title} — vista ${idx + 2}`}
                 loading="lazy"
               />

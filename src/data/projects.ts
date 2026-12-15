@@ -3,11 +3,14 @@ import { assetUrl } from '../utils/assetUrl';
 
 export type ProjectCategory =
   | 'centros-comerciales'
+  | 'tiendas-retail'
   | 'viviendas'
+  | 'casas'
   | 'salud'
   | 'oficinas'
   | 'hoteles'
-  | 'interiorismo';
+  | 'interiorismo'
+  | 'industria-logistica';
 
 export interface MediaItem {
   src: string;
@@ -35,6 +38,7 @@ export interface Project {
   architects: string;
   summary: string;
   description: string[];
+  storeGroups?: { label: string; locations: string[] }[];
   coverImage: string;
   gallery: MediaItem[];
 }
@@ -49,11 +53,14 @@ export interface ArchiveProjectItem {
 export const CATEGORY_FILTERS: { key: 'all' | ProjectCategory; label: string }[] = [
   { key: 'all', label: 'Todos' },
   { key: 'centros-comerciales', label: 'Centros Comerciales' },
+  { key: 'tiendas-retail', label: 'Tiendas y Retail' },
   { key: 'viviendas', label: 'Viviendas' },
+  { key: 'casas', label: 'Casas' },
   { key: 'salud', label: 'Salud' },
   { key: 'oficinas', label: 'Oficinas' },
   { key: 'hoteles', label: 'Hoteles' },
   { key: 'interiorismo', label: 'Interiorismo' },
+  { key: 'industria-logistica', label: 'Industria y Logística' },
 ];
 
 const manifestProjects = mediaManifest.projects as Record<string, MediaItem[]>;
@@ -794,6 +801,255 @@ export const projects: Project[] = [
     coverImage: getCover('habilitacion-sala-de-reuniones-anglo-american'),
     gallery: getGallery('habilitacion-sala-de-reuniones-anglo-american'),
   },
+  {
+    slug: 'ikea-open-kennedy',
+    order: 30,
+    featured: false,
+    title: 'IKEA Open Kennedy',
+    category: 'tiendas-retail',
+    categoryLabel: 'Tiendas y Retail',
+    location: 'Las Condes, Santiago',
+    year: '2023',
+    status: 'Construido',
+    client: 'Falabella Inmobiliaria',
+    area: '15.300 m² aprox.',
+    architects: '',
+    summary:
+      'En IKEA Open Kennedy, una lucarna ilumina el espacio de doble altura que conecta los niveles de la tienda.',
+    description: [
+      'Las escaleras mecánicas y la escalera de peldaños de madera comparten este espacio. En el comedor, las lámparas suspendidas acercan la luz a las mesas bajo la estructura de cubierta a la vista.',
+    ],
+    coverImage: getCover('ikea-open-kennedy'),
+    gallery: getGallery('ikea-open-kennedy'),
+  },
+  {
+    slug: 'tiendas-sodimac',
+    order: 31,
+    featured: false,
+    title: 'Tiendas Sodimac',
+    category: 'tiendas-retail',
+    categoryLabel: 'Tiendas y Retail',
+    location: 'Chile',
+    year: '',
+    status: '',
+    client: 'Sodimac',
+    area: '',
+    architects: '',
+    summary:
+      'Desde Alto Hospicio hasta Coyhaique, el trabajo para Sodimac reúne 20 tiendas de hogar y 10 habilitaciones de locales.',
+    description: [
+      'Las vistas aéreas muestran cómo cambia la relación entre la sala de ventas, los accesos y los estacionamientos según la forma de cada terreno.',
+    ],
+    storeGroups: [
+      {
+        label: 'Tiendas hogar',
+        locations: [
+          'Alto Hospicio', 'Calama', 'Concepción', 'Copiapó', 'Coyhaique',
+          'El Bosque', 'Gran Avenida', 'Angol', 'Antofagasta', 'Las Condes',
+          'Ñuñoa', 'Puerto Montt', 'Quilicura', 'Quilín', 'Huechuraba',
+          'Fontova', 'Osorno', 'Temuco', 'Talca', 'Valdivia',
+        ],
+      },
+      {
+        label: 'Habilitaciones de tiendas',
+        locations: [
+          'Villarrica', 'Los Pablos', 'Megacenter', 'Paseo Estación', 'Puerto Montt 2',
+          'Rancagua', 'Talcahuano', 'Chicureo', 'Valparaíso', 'Los Dominicos',
+        ],
+      },
+    ],
+    coverImage: getCover('tiendas-sodimac'),
+    gallery: getGallery('tiendas-sodimac'),
+  },
+  {
+    slug: 'edificio-terrazas-de-cochoa',
+    order: 32,
+    featured: false,
+    title: 'Edificio Terrazas de Cochoa',
+    category: 'viviendas',
+    categoryLabel: 'Viviendas',
+    location: 'Viña del Mar',
+    year: '2015',
+    status: 'Construido',
+    client: 'Inmobiliaria Numancia',
+    area: '24.000 m² aprox.',
+    architects: '',
+    summary:
+      'En Cochoa, las terrazas escalonadas dibujan el perfil del edificio sobre la ladera.',
+    description: [
+      'Los primeros pisos forman una base continua frente a la calle. Más arriba, cada nivel retrocede y deja espacio para terrazas con jardineras y pérgolas blancas.',
+    ],
+    coverImage: getCover('edificio-terrazas-de-cochoa'),
+    gallery: getGallery('edificio-terrazas-de-cochoa'),
+  },
+  {
+    slug: 'edificio-arboleda',
+    order: 33,
+    featured: false,
+    title: 'Edificio Arboleda',
+    category: 'viviendas',
+    categoryLabel: 'Viviendas',
+    location: 'Viña del Mar',
+    year: '2025',
+    status: 'En construcción',
+    client: 'Bezanilla Inmobiliaria',
+    area: '15.000 m² aprox.',
+    architects: '',
+    summary:
+      'Los balcones de Arboleda envuelven las esquinas de este edificio residencial de Viña del Mar.',
+    description: [
+      'Los bordes curvos de las losas se prolongan a lo largo de la fachada. Entre los balcones, franjas verticales de luz recorren el edificio hasta las cubiertas del último piso.',
+    ],
+    coverImage: getCover('edificio-arboleda'),
+    gallery: getGallery('edificio-arboleda'),
+  },
+  {
+    slug: 'casa-angulo-i',
+    order: 34,
+    featured: false,
+    title: 'Casa Angulo I',
+    category: 'casas',
+    categoryLabel: 'Casas',
+    location: 'Hacienda Chicureo',
+    year: '2011',
+    status: 'Construida',
+    client: 'Privado',
+    area: '',
+    architects: '',
+    summary:
+      'Una terraza cubierta une los recintos de la casa con el jardín y la piscina en Hacienda Chicureo.',
+    description: [
+      'El alero recorre la fachada sobre ventanales de piso a cielo. Una serie de celosías verticales filtra la luz en un tramo de la terraza.',
+    ],
+    coverImage: getCover('casa-angulo-i'),
+    gallery: getGallery('casa-angulo-i'),
+  },
+  {
+    slug: 'casa-angulo-ii',
+    order: 35,
+    featured: false,
+    title: 'Casa Angulo II',
+    category: 'casas',
+    categoryLabel: 'Casas',
+    location: 'Hacienda Chicureo',
+    year: '',
+    status: 'En proyecto (2025)',
+    client: 'Privado',
+    area: '',
+    architects: '',
+    summary:
+      'La segunda casa en Hacienda Chicureo se escalona sobre un terreno en pendiente.',
+    description: [
+      'Los niveles superiores se proyectan sobre la ladera. Muros y losas enmarcan terrazas profundas frente a los recintos interiores.',
+    ],
+    coverImage: getCover('casa-angulo-ii'),
+    gallery: getGallery('casa-angulo-ii'),
+  },
+  {
+    slug: 'casa-mirador-del-lago',
+    order: 36,
+    featured: false,
+    title: 'Casa Mirador del Lago',
+    category: 'casas',
+    categoryLabel: 'Casas',
+    location: 'Pucón',
+    year: '',
+    status: 'En construcción (2025)',
+    client: 'Privado',
+    area: '',
+    architects: '',
+    summary:
+      'En una ladera de Pucón, la casa se apoya en el terreno por un extremo y se eleva sobre soportes diagonales por el otro.',
+    description: [
+      'Una terraza recorre el nivel superior. La pérgola prolonga la cubierta frente a los ventanales y deja pasar la luz entre sus vigas.',
+    ],
+    coverImage: getCover('casa-mirador-del-lago'),
+    gallery: getGallery('casa-mirador-del-lago'),
+  },
+  {
+    slug: 'casa-rinimapu',
+    order: 37,
+    featured: false,
+    title: 'Casa Riñimapu',
+    category: 'casas',
+    categoryLabel: 'Casas',
+    location: 'Panguipulli',
+    year: '',
+    status: 'En construcción (2025)',
+    client: 'Privado',
+    area: '',
+    architects: '',
+    summary:
+      'En Panguipulli, una sucesión de apoyos en V sostiene la casa sobre la pendiente.',
+    description: [
+      'El volumen principal se extiende en horizontal frente a la pradera. Un cuerpo rojo sobresale de la cubierta y marca el centro de la fachada vidriada.',
+    ],
+    coverImage: getCover('casa-rinimapu'),
+    gallery: getGallery('casa-rinimapu'),
+  },
+  {
+    slug: 'talleres-bss-primaria',
+    order: 38,
+    featured: false,
+    title: 'Talleres y Oficinas BSS Primaria',
+    category: 'industria-logistica',
+    categoryLabel: 'Industria y Logística',
+    location: 'Quilicura, Santiago',
+    year: '',
+    status: 'En construcción (2025)',
+    client: 'BSS Primaria',
+    area: '',
+    architects: '',
+    summary:
+      'En Quilicura, una fachada de celosías verticales se extiende frente a la nave de los talleres de BSS Primaria.',
+    description: [
+      'Un marco amarillo delimita la celosía sobre el revestimiento oscuro. El mismo color señala los accesos en los extremos del edificio.',
+    ],
+    coverImage: getCover('talleres-bss-primaria'),
+    gallery: getGallery('talleres-bss-primaria'),
+  },
+  {
+    slug: 'talleres-d-layout',
+    order: 39,
+    featured: false,
+    title: 'Talleres y Oficinas D-Layout',
+    category: 'industria-logistica',
+    categoryLabel: 'Industria y Logística',
+    location: 'Lampa, Santiago',
+    year: '2024',
+    status: 'Construido',
+    client: 'D-Layout SpA',
+    area: '',
+    architects: '',
+    summary:
+      'Un ventanal de doble altura deja ver la escalera interior desde el acceso a las oficinas de D-Layout en Lampa.',
+    description: [
+      'El revestimiento oscuro de los talleres enmarca el frente vidriado. Una marquesina marca la entrada al término del sendero peatonal.',
+    ],
+    coverImage: getCover('talleres-d-layout'),
+    gallery: getGallery('talleres-d-layout'),
+  },
+  {
+    slug: 'bodega-robotizada-lo-espejo',
+    order: 40,
+    featured: false,
+    title: 'Bodega Robotizada CD Lo Espejo',
+    category: 'industria-logistica',
+    categoryLabel: 'Industria y Logística',
+    location: 'Cerrillos, Santiago',
+    year: '',
+    status: 'Construida',
+    client: 'Sodimac S.A.',
+    area: '24.226 m²',
+    architects: '',
+    summary:
+      'La bodega robotizada del Centro de Distribución Lo Espejo de Sodimac ocupa 24.226 m² en Cerrillos.',
+    description: [
+      'En el interior de la nave, pasillos longitudinales recorren las estructuras metálicas que sostienen varios niveles de trabajo. La instalación incorpora brazos robóticos.',
+    ],
+    coverImage: getCover('bodega-robotizada-lo-espejo'),
+    gallery: getGallery('bodega-robotizada-lo-espejo'),
+  },
 ];
 
 /**
@@ -826,6 +1082,18 @@ export const archiveProjects: ArchiveProjectItem[] = [
   },
   {
     title: 'Edificio Vista Parque',
+    categoryLabel: 'Viviendas',
+    client: 'Bezanilla Inmobiliaria',
+    note: 'Registro en archivo — fotografías por incorporar',
+  },
+  {
+    title: 'Edificio Parque Norte',
+    categoryLabel: 'Viviendas',
+    client: 'Inmobiliaria Ardac',
+    note: 'Registro en archivo — fotografías por incorporar',
+  },
+  {
+    title: 'Edificio Calafquén',
     categoryLabel: 'Viviendas',
     client: 'Bezanilla Inmobiliaria',
     note: 'Registro en archivo — fotografías por incorporar',
