@@ -872,8 +872,8 @@
   "studio": {
     "team": {
       "src": "/media/studio/team.webp",
-      "width": 1600,
-      "height": 1067
+      "width": 1024,
+      "height": 576
     }
   },
   "extras": {
