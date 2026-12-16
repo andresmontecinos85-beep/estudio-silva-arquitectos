@@ -93,8 +93,8 @@ export const projects: Project[] = [
     location: 'Reñaca · Concón, Viña del Mar',
     year: '2026',
     status: 'Proyecto',
-    client: 'Desarrollo Inmobiliario',
-    area: 'Boulevard comercial y áreas verdes',
+    client: 'Inmobiliaria Ardac',
+    area: '3.164,74 m²',
     summary:
       'Boulevard comercial y gastronómico a cielo abierto que articula locales vidriados, terrazas sombreadas y un parque urbano peatonal en el borde costero.',
     description: [
@@ -112,11 +112,11 @@ export const projects: Project[] = [
     title: 'Centro Comercial Trama',
     category: 'centros-comerciales',
     categoryLabel: 'Centros Comerciales',
-    location: 'Santiago',
+    location: 'Viña del Mar',
     year: '2026',
     status: 'Proyecto',
-    client: 'Desarrollo Inmobiliario',
-    area: 'Centro comercial de dos niveles',
+    client: 'Inmobiliaria Bezanilla',
+    area: '1.097,34 m²',
     summary:
       'Centro comercial contemporáneo de dos niveles definido por una trama rítmica de celosías de madera, volúmenes de ladrillo oscuro y terrazas gastronómicas.',
     description: [
@@ -778,7 +778,7 @@ export const projects: Project[] = [
     location: 'Las Condes, Santiago',
     year: '2023',
     status: 'Construido',
-    client: 'Falabella Inmobiliaria',
+    client: 'IKEA',
     area: '15.300 m² aprox.',
     summary:
       'En IKEA Open Kennedy, una lucarna ilumina el espacio de doble altura que conecta los niveles de la tienda.',
@@ -798,7 +798,7 @@ export const projects: Project[] = [
     location: 'Chile',
     year: '',
     status: '',
-    client: 'Sodimac',
+    client: 'Sodimac Homecenter',
     area: '',
     summary:
       'Desde Alto Hospicio hasta Coyhaique, el trabajo para Sodimac reúne 20 tiendas de hogar y 10 habilitaciones de locales.',
@@ -1005,6 +1005,26 @@ export const projects: Project[] = [
     ],
     coverImage: getCover('bodega-robotizada-lo-espejo'),
     gallery: getGallery('bodega-robotizada-lo-espejo'),
+  },
+  {
+    slug: 'diseno-piloto-edificio-arboleda',
+    order: 41,
+    featured: false,
+    title: 'Diseño piloto Edificio Arboleda',
+    category: 'interiorismo',
+    categoryLabel: 'Interiorismo',
+    location: 'Viña del Mar',
+    year: '',
+    status: 'Propuesta',
+    client: '',
+    area: '',
+    summary:
+      'En el departamento piloto del piso 15 del Edificio Arboleda, el estar y el comedor se abren a una terraza de borde curvo.',
+    description: [
+      'La luz indirecta enmarca el muro del recibidor y destaca las vetas horizontales que se repiten en el estar. En la cocina, una repisa negra suspendida sobre la isla deja libre la vista hacia el comedor.',
+    ],
+    coverImage: getCover('diseno-piloto-edificio-arboleda'),
+    gallery: getGallery('diseno-piloto-edificio-arboleda'),
   },
 ];
 

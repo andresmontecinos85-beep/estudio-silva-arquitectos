@@ -104,6 +104,78 @@
         "width": 1672,
         "height": 941,
         "highRes": true
+      },
+      {
+        "src": "/media/projects/centro-comercial-paseo-dunas/04.webp",
+        "width": 1672,
+        "height": 941,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/centro-comercial-paseo-dunas/05.webp",
+        "width": 1086,
+        "height": 1448,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/centro-comercial-paseo-dunas/06.webp",
+        "width": 1086,
+        "height": 1448,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/centro-comercial-paseo-dunas/07.webp",
+        "width": 1086,
+        "height": 1448,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/centro-comercial-paseo-dunas/08.webp",
+        "width": 1086,
+        "height": 1448,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/centro-comercial-paseo-dunas/09.webp",
+        "width": 1086,
+        "height": 1448,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/centro-comercial-paseo-dunas/10.webp",
+        "width": 1672,
+        "height": 941,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/centro-comercial-paseo-dunas/11.webp",
+        "width": 1448,
+        "height": 1086,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/centro-comercial-paseo-dunas/12.webp",
+        "width": 1672,
+        "height": 941,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/centro-comercial-paseo-dunas/13.webp",
+        "width": 1672,
+        "height": 941,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/centro-comercial-paseo-dunas/14.webp",
+        "width": 1448,
+        "height": 1086,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/centro-comercial-paseo-dunas/15.webp",
+        "width": 1672,
+        "height": 941,
+        "highRes": true
       }
     ],
     "centro-comercial-arboleda": [
@@ -870,12 +942,6 @@
     ],
     "tiendas-sodimac": [
       {
-        "src": "/media/projects/tiendas-sodimac/01.webp",
-        "width": 1657,
-        "height": 949,
-        "highRes": true
-      },
-      {
         "src": "/media/projects/tiendas-sodimac/02.webp",
         "width": 1448,
         "height": 1086,
@@ -885,6 +951,12 @@
         "src": "/media/projects/tiendas-sodimac/03.webp",
         "width": 1673,
         "height": 940,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/tiendas-sodimac/01.webp",
+        "width": 1657,
+        "height": 949,
         "highRes": true
       }
     ],
@@ -951,6 +1023,144 @@
         "src": "/media/projects/edificio-arboleda/03.webp",
         "width": 1672,
         "height": 941,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-arboleda/04.webp",
+        "width": 1448,
+        "height": 1086,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-arboleda/05.webp",
+        "width": 1492,
+        "height": 1054,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-arboleda/06.webp",
+        "width": 1493,
+        "height": 1053,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-arboleda/07.webp",
+        "width": 1441,
+        "height": 1092,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-arboleda/08.webp",
+        "width": 1441,
+        "height": 1092,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-arboleda/09.webp",
+        "width": 1672,
+        "height": 941,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-arboleda/10.webp",
+        "width": 1494,
+        "height": 1053,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-arboleda/11.webp",
+        "width": 1448,
+        "height": 1086,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-arboleda/12.webp",
+        "width": 1438,
+        "height": 1094,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-arboleda/13.webp",
+        "width": 1438,
+        "height": 1094,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-arboleda/14.webp",
+        "width": 1437,
+        "height": 1095,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-arboleda/15.webp",
+        "width": 1462,
+        "height": 1076,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-arboleda/16.webp",
+        "width": 1462,
+        "height": 1076,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-arboleda/17.webp",
+        "width": 1402,
+        "height": 1122,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-arboleda/18.webp",
+        "width": 1404,
+        "height": 1120,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-arboleda/19.webp",
+        "width": 1402,
+        "height": 1122,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-arboleda/20.webp",
+        "width": 1402,
+        "height": 1122,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-arboleda/21.webp",
+        "width": 1402,
+        "height": 1122,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-arboleda/22.webp",
+        "width": 1402,
+        "height": 1122,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-arboleda/23.webp",
+        "width": 1402,
+        "height": 1122,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-arboleda/24.webp",
+        "width": 1402,
+        "height": 1122,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-arboleda/25.webp",
+        "width": 1402,
+        "height": 1122,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-arboleda/26.webp",
+        "width": 1402,
+        "height": 1122,
         "highRes": true
       }
     ],
@@ -1055,6 +1265,80 @@
         "src": "/media/projects/bodega-robotizada-lo-espejo/03.webp",
         "width": 1086,
         "height": 1448,
+        "highRes": true
+      }
+    ],
+    "diseno-piloto-edificio-arboleda": [
+      {
+        "src": "/media/projects/diseno-piloto-edificio-arboleda/01.webp",
+        "width": 1448,
+        "height": 1086,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/diseno-piloto-edificio-arboleda/02.webp",
+        "width": 1535,
+        "height": 1024,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/diseno-piloto-edificio-arboleda/03.webp",
+        "width": 1537,
+        "height": 1023,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/diseno-piloto-edificio-arboleda/04.webp",
+        "width": 1537,
+        "height": 1023,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/diseno-piloto-edificio-arboleda/05.webp",
+        "width": 1536,
+        "height": 1024,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/diseno-piloto-edificio-arboleda/06.webp",
+        "width": 1536,
+        "height": 1024,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/diseno-piloto-edificio-arboleda/07.webp",
+        "width": 1250,
+        "height": 954,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/diseno-piloto-edificio-arboleda/08.webp",
+        "width": 1448,
+        "height": 1086,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/diseno-piloto-edificio-arboleda/09.webp",
+        "width": 1536,
+        "height": 1024,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/diseno-piloto-edificio-arboleda/10.webp",
+        "width": 1672,
+        "height": 941,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/diseno-piloto-edificio-arboleda/11.webp",
+        "width": 1537,
+        "height": 1023,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/diseno-piloto-edificio-arboleda/12.webp",
+        "width": 1536,
+        "height": 1024,
         "highRes": true
       }
     ]
