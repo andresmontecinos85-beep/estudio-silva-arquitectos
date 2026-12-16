@@ -91,20 +91,13 @@ export function ServiceDetailPage() {
 
       {/* 7. Prev / Next Service 50/50 Nav */}
       <SplitNavCards
-        left={{
-          eyebrow: 'Especialidad anterior',
-          title: prev.title,
+        items={[prev, next].map((item, index) => ({
+          eyebrow: index === 0 ? 'Especialidad anterior' : 'Siguiente especialidad',
+          title: item.title,
           ctaLabel: 'Ver especialidad',
-          to: `/servicios/${prev.slug}`,
-          image: prev.heroImage,
-        }}
-        right={{
-          eyebrow: 'Siguiente especialidad',
-          title: next.title,
-          ctaLabel: 'Ver especialidad',
-          to: `/servicios/${next.slug}`,
-          image: next.heroImage,
-        }}
+          to: `/servicios/${item.slug}`,
+          image: item.heroImage,
+        }))}
       />
 
       {/* 8. Footer */}

@@ -6,6 +6,13 @@ import { getAdjacentProjects, getProjectBySlug } from '../data/projects';
 import { SplitNavCards } from '../components/SplitNavCards';
 import { DualButton } from '../components/DualButton';
 
+const navigationLabels: Record<number, string> = {
+  [-2]: 'Dos proyectos antes',
+  [-1]: 'Proyecto anterior',
+  1: 'Siguiente proyecto',
+  2: 'Dos proyectos después',
+};
+
 export function ProjectDetailPage() {
   const { slug } = useParams<{ slug: string }>();
   const galleryRef = useRef<HTMLDivElement>(null);
@@ -43,13 +50,18 @@ export function ProjectDetailPage() {
 
   const heroMedia = project.gallery[0];
   const restGallery = project.gallery.slice(1);
-  const { prev, next } = getAdjacentProjects(project.slug);
+  const navigation = getAdjacentProjects(project).map(({ project: neighbor, offset }) => ({
+    eyebrow: navigationLabels[offset],
+    title: neighbor.title,
+    ctaLabel: 'Ver proyecto',
+    to: `/proyectos/${neighbor.slug}`,
+    image: neighbor.coverImage,
+  }));
   const details = [
     ['Año / Estado', [project.status, project.year].filter(Boolean).join(' · ')],
     ['Ubicación', project.location],
     ['Mandante', project.client],
     ['Superficie', project.area],
-    ['Arquitectos', project.architects],
   ].filter(([, value]) => value);
 
   return (
@@ -144,23 +156,7 @@ export function ProjectDetailPage() {
         </section>
       )}
 
-      {/* 50/50 Prev / Next Project Navigation (Bloom3D ends detail pages here without footer) */}
-      <SplitNavCards
-        left={{
-          eyebrow: 'Proyecto anterior',
-          title: prev.title,
-          ctaLabel: 'Ver proyecto',
-          to: `/proyectos/${prev.slug}`,
-          image: prev.coverImage,
-        }}
-        right={{
-          eyebrow: 'Siguiente proyecto',
-          title: next.title,
-          ctaLabel: 'Ver proyecto',
-          to: `/proyectos/${next.slug}`,
-          image: next.coverImage,
-        }}
-      />
+      <SplitNavCards items={navigation} />
     </main>
   );
 }

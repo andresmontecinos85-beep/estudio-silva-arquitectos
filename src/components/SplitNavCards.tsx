@@ -9,14 +9,15 @@ export interface SplitNavItem {
 }
 
 interface SplitNavCardsProps {
-  left: SplitNavItem;
-  right: SplitNavItem;
+  items: SplitNavItem[];
 }
 
-export function SplitNavCards({ left, right }: SplitNavCardsProps) {
+export function SplitNavCards({ items }: SplitNavCardsProps) {
+  if (!items.length) return null;
+
   return (
     <section className="section-split-nav">
-      {[left, right].map((card) => (
+      {items.map((card) => (
         <Link key={card.to} to={card.to} className="split-nav-card group-hover-underline">
           <img src={card.image} alt={card.title} loading="lazy" />
           <div className="split-nav-card__scrim" aria-hidden="true" />

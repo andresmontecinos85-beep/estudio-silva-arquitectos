@@ -35,7 +35,6 @@ export interface Project {
   status: string;
   client: string;
   area: string;
-  architects: string;
   summary: string;
   description: string[];
   storeGroups?: { label: string; locations: string[] }[];
@@ -96,7 +95,6 @@ export const projects: Project[] = [
     status: 'Proyecto',
     client: 'Desarrollo Inmobiliario',
     area: 'Boulevard comercial y áreas verdes',
-    architects: 'Estudio Silva Arquitectos',
     summary:
       'Boulevard comercial y gastronómico a cielo abierto que articula locales vidriados, terrazas sombreadas y un parque urbano peatonal en el borde costero.',
     description: [
@@ -119,7 +117,6 @@ export const projects: Project[] = [
     status: 'Proyecto',
     client: 'Desarrollo Inmobiliario',
     area: 'Centro comercial de dos niveles',
-    architects: 'Estudio Silva Arquitectos',
     summary:
       'Centro comercial contemporáneo de dos niveles definido por una trama rítmica de celosías de madera, volúmenes de ladrillo oscuro y terrazas gastronómicas.',
     description: [
@@ -142,7 +139,6 @@ export const projects: Project[] = [
     status: 'Proyecto',
     client: 'Desarrollo Inmobiliario',
     area: 'Torre corporativa y zócalo comercial',
-    architects: 'Estudio Silva Arquitectos',
     summary:
       'Torre corporativa de oficinas de líneas contemporáneas con fachadas vidriadas de piso a cielo, desplazamientos volumétricos y un zócalo comercial activo.',
     description: [
@@ -165,7 +161,6 @@ export const projects: Project[] = [
     status: 'Construido',
     client: 'Inmobiliaria Soc. Rentas Falabella',
     area: '124.000 m² aprox.',
-    architects: 'Estudio Silva Arquitectos',
     summary:
       'Complejo comercial y gastronómico de gran escala en el eje Kennedy, articulado mediante fachadas vidriadas y terrazas abiertas hacia la ciudad.',
     description: [
@@ -188,7 +183,6 @@ export const projects: Project[] = [
     status: 'Construido',
     client: 'Bezanilla & Ardac Inmobiliarias',
     area: '25.000 m² aprox.',
-    architects: 'Estudio Silva Arquitectos',
     summary:
       'Conjunto residencial costero de volumetría curva blanca que dialoga con la topografía de Reñaca y las vistas abiertas al océano Pacífico.',
     description: [
@@ -211,7 +205,6 @@ export const projects: Project[] = [
     status: 'Construido',
     client: 'Inmobiliaria Ardac',
     area: '18.900 m² aprox.',
-    architects: 'Estudio Silva Arquitectos',
     summary:
       'Centro comercial mixto en el sector alto de Reñaca-Concón que articula placa comercial abierta y torre profesional.',
     description: [
@@ -234,7 +227,6 @@ export const projects: Project[] = [
     status: 'Proyecto',
     client: 'Bezanilla Inmobiliaria',
     area: '1.900 m² aprox.',
-    architects: 'Estudio Silva Arquitectos',
     summary:
       'Strip center de escala barrial diseñado con quiebresoles de madera, hormigón visto y vitrinas continuas integradas al paisaje arborizado.',
     description: [
@@ -257,7 +249,6 @@ export const projects: Project[] = [
     status: 'Construido',
     client: 'Bezanilla Inmobiliaria',
     area: '7.750 m² aprox.',
-    architects: 'Estudio Silva Arquitectos',
     summary:
       'Edificio residencial distinguido por un hall vidriado en doble altura con muros cortina de cristal templado y piedra travertino.',
     description: [
@@ -280,7 +271,6 @@ export const projects: Project[] = [
     status: 'Construido',
     client: 'Bezanilla Inmobiliaria',
     area: '30.000 m² aprox.',
-    architects: 'Estudio Silva Arquitectos',
     summary:
       'Conjunto residencial en altura de 30.000 m² caracterizado por un núcleo vertical vidriado iluminado y amplias terrazas escalonadas.',
     description: [
@@ -303,7 +293,6 @@ export const projects: Project[] = [
     status: 'Construido',
     client: 'Pontificia Universidad Católica de Chile',
     area: '24.500 m² aprox.',
-    architects: 'Estudio Silva Arquitectos',
     summary:
       'Infraestructura hospitalaria universitaria de 24.500 m² concebida con flujos clínicos precisos, iluminación natural y sobriedad formal.',
     description: [
@@ -326,7 +315,6 @@ export const projects: Project[] = [
     status: 'Construido',
     client: 'Grupo Gildemeister',
     area: '34.000 m² aprox.',
-    architects: 'P. Silva',
     summary:
       'Sede corporativa de 34.000 m² en Las Condes con plantas libres eficientes, muro cortina de control solar y hall institucional de gran escala.',
     description: [
@@ -349,7 +337,6 @@ export const projects: Project[] = [
     status: 'Construido',
     client: 'Inmobiliaria Bezanilla',
     area: '8.000 m² aprox.',
-    architects: 'P. Silva',
     summary:
       'Edificio de oficinas y servicios revestido en piedra natural con ritmo vertical de vanos vidriados y placa comercial en primer nivel.',
     description: [
@@ -372,7 +359,6 @@ export const projects: Project[] = [
     status: 'Construido',
     client: 'Inmobiliaria Ardac',
     area: '20.000 m² aprox.',
-    architects: 'P. Silva',
     summary:
       'Torre hotelera ejecutiva de 20.000 m² en el distrito financiero de Las Condes con salones de eventos, restaurante y habitaciones panorámicas.',
     description: [
@@ -395,7 +381,6 @@ export const projects: Project[] = [
     status: 'Construido',
     client: 'GS1 Chile',
     area: 'Habilitación interior',
-    architects: 'P. Silva',
     summary:
       'Arquitectura interior corporativa basada en transparencias acústicas, carpinterías a medida e iluminación integrada para trabajo colaborativo.',
     description: [
@@ -418,7 +403,6 @@ export const projects: Project[] = [
     status: 'Construido',
     client: 'Edificio Albamar',
     area: 'Hall residencial',
-    architects: 'P. Silva',
     summary:
       'Diseño interior de acceso residencial que prolonga la estética blanca y luminosa de la arquitectura exterior hacia el recibo interior.',
     description: [
@@ -440,7 +424,6 @@ export const projects: Project[] = [
     status: 'Construido',
     client: 'Mall Plaza',
     area: '96.000 m² aprox.',
-    architects: 'Estudio Silva Arquitectos',
     summary:
       'Gran centro comercial urbano de 96.000 m² orientado hacia el río Biobío, integrando comercio, entretención y paseo ribereño.',
     description: [
@@ -462,7 +445,6 @@ export const projects: Project[] = [
     status: 'Proyecto',
     client: 'Inmobiliaria Autoshopping',
     area: '12.000 m² aprox.',
-    architects: 'Estudio Silva Arquitectos',
     summary:
       'Centro especializado automotriz de 12.000 m² con exhibición continua en vitrina, bahías de servicio y circulaciones vehiculares segregadas.',
     description: [
@@ -484,7 +466,6 @@ export const projects: Project[] = [
     status: 'Construido',
     client: 'Falabella Inmobiliaria',
     area: '43.000 m² aprox.',
-    architects: 'P. Silva · R. Hernández',
     summary:
       'Equipamiento comercial metropolitano de más de 41.300–43.000 m² que articula tiendas ancla, patio de comidas y plaza exterior cubierta.',
     description: [
@@ -506,7 +487,6 @@ export const projects: Project[] = [
     status: 'Construido',
     client: 'Bezanilla Inmobiliaria',
     area: '25.000 m² aprox.',
-    architects: 'Estudio Silva Arquitectos',
     summary:
       'Conjunto habitacional rodeado de bosque nativo con 25.000 m² construidos, circulaciones luminosas y terrazas hacia quebradas arborizadas.',
     description: [
@@ -528,7 +508,6 @@ export const projects: Project[] = [
     status: 'Construido',
     client: 'Inmobiliaria Ardac',
     area: '10.100 m² aprox.',
-    architects: 'Estudio Silva Arquitectos',
     summary:
       'Edificio residencial de 10.100 m² con vistas directas a Playa Los Lilenes y áreas comunes panorámicas.',
     description: [
@@ -550,7 +529,6 @@ export const projects: Project[] = [
     status: 'Proyecto',
     client: 'Inmobiliaria Desco',
     area: '21.200 m² aprox.',
-    architects: 'Estudio Silva Arquitectos',
     summary:
       'Proyecto residencial de 21.200 m² en sector Cochoa diseñado para aprovechar la topografía elevada y las vistas hacia el océano.',
     description: [
@@ -572,7 +550,6 @@ export const projects: Project[] = [
     status: 'Construido',
     client: 'Bezanilla Inmobiliaria',
     area: '30.200 m² aprox.',
-    architects: 'Estudio Silva Arquitectos',
     summary:
       'Torres residenciales gemelas de 30.200 m² con arquitectura contemporánea y amplias zonas recreativas frente al borde costero.',
     description: [
@@ -594,7 +571,6 @@ export const projects: Project[] = [
     status: 'Construido',
     client: 'Pontificia Universidad Católica de Chile',
     area: '16.000 m² aprox.',
-    architects: 'Estudio Silva Arquitectos',
     summary:
       'Edificio de atención ambulatoria y diagnóstico de 16.000 m² integrado al complejo clínico universitario del centro de Santiago.',
     description: [
@@ -616,7 +592,6 @@ export const projects: Project[] = [
     status: 'Construido',
     client: 'Pontificia Universidad Católica de Chile',
     area: '8.500 m² aprox.',
-    architects: 'Estudio Silva Arquitectos',
     summary:
       'Edificio académico y de laboratorios de 8.500 m² diseñado para investigación biomédica de alta exigencia técnica.',
     description: [
@@ -638,7 +613,6 @@ export const projects: Project[] = [
     status: 'Construido',
     client: 'Falabella Inmobiliaria',
     area: '18.000 m² aprox.',
-    architects: 'Estudio Silva Arquitectos',
     summary:
       'Centro corporativo de 18.000 m² diseñado con plantas de gran amplitud, eficiencia energética y patios interiores iluminados.',
     description: [
@@ -660,7 +634,6 @@ export const projects: Project[] = [
     status: 'Construidos',
     client: 'Grupo Pacífico Sur',
     area: '98.000 m² aprox.',
-    architects: 'P. Silva',
     summary:
       'Complejos hoteleros, gastronómicos y de entretenimiento en tres ciudades del sur y extremo sur de Chile sumando 98.000 m² totales.',
     description: [
@@ -682,7 +655,6 @@ export const projects: Project[] = [
     status: 'Construido',
     client: 'Edificio Vespucio 100',
     area: 'Núcleo de circulaciones',
-    architects: 'P. Silva',
     summary:
       'Renovación arquitectónica de hall de ascensores corporativos mediante revestimientos lineales, iluminación cenital y señalética integrada.',
     description: [
@@ -704,7 +676,6 @@ export const projects: Project[] = [
     status: 'Construido',
     client: 'Oficinas B&B',
     area: 'Habilitación corporativa',
-    architects: 'P. Silva',
     summary:
       'Espacio de trabajo ejecutivo en Reñaca diseñado con maderas cálidas, divisiones acristaladas y equipamiento a medida.',
     description: [
@@ -726,7 +697,6 @@ export const projects: Project[] = [
     status: 'Construido',
     client: 'Banco Santander',
     area: 'Sucursal banca privada',
-    architects: 'P. Silva',
     summary:
       'Sucursal de atención preferente ubicada en Torre Titanium La Portada, enfocada en privacidad acústica y materiales de alto estándar.',
     description: [
@@ -748,7 +718,6 @@ export const projects: Project[] = [
     status: 'Construido',
     client: 'ING Chile',
     area: 'Sucursal comercial',
-    architects: 'P. Silva',
     summary:
       'Habilitación de sucursal financiera en Avenida Apoquindo con módulos de atención ágiles y clara identidad espacial.',
     description: [
@@ -770,7 +739,6 @@ export const projects: Project[] = [
     status: 'Construido',
     client: 'Grupo Gildemeister',
     area: 'Hall corporativo',
-    architects: 'P. Silva',
     summary:
       'Vestíbulo principal de gran escala con revestimientos pétreos, luminarias lineales y control de acceso integrado a la arquitectura.',
     description: [
@@ -792,7 +760,6 @@ export const projects: Project[] = [
     status: 'Construido',
     client: 'Anglo American',
     area: 'Sala de directorio',
-    architects: 'P. Silva',
     summary:
       'Diseño interior de sala de directorio ejecutiva con integración audiovisual invisible, acústica controlada y mesa monumental.',
     description: [
@@ -813,7 +780,6 @@ export const projects: Project[] = [
     status: 'Construido',
     client: 'Falabella Inmobiliaria',
     area: '15.300 m² aprox.',
-    architects: '',
     summary:
       'En IKEA Open Kennedy, una lucarna ilumina el espacio de doble altura que conecta los niveles de la tienda.',
     description: [
@@ -834,7 +800,6 @@ export const projects: Project[] = [
     status: '',
     client: 'Sodimac',
     area: '',
-    architects: '',
     summary:
       'Desde Alto Hospicio hasta Coyhaique, el trabajo para Sodimac reúne 20 tiendas de hogar y 10 habilitaciones de locales.',
     description: [
@@ -873,7 +838,6 @@ export const projects: Project[] = [
     status: 'Construido',
     client: 'Inmobiliaria Numancia',
     area: '24.000 m² aprox.',
-    architects: '',
     summary:
       'En Cochoa, las terrazas escalonadas dibujan el perfil del edificio sobre la ladera.',
     description: [
@@ -894,7 +858,6 @@ export const projects: Project[] = [
     status: 'En construcción',
     client: 'Bezanilla Inmobiliaria',
     area: '15.000 m² aprox.',
-    architects: '',
     summary:
       'Los balcones de Arboleda envuelven las esquinas de este edificio residencial de Viña del Mar.',
     description: [
@@ -915,7 +878,6 @@ export const projects: Project[] = [
     status: 'Construida',
     client: 'Privado',
     area: '',
-    architects: '',
     summary:
       'Una terraza cubierta une los recintos de la casa con el jardín y la piscina en Hacienda Chicureo.',
     description: [
@@ -936,7 +898,6 @@ export const projects: Project[] = [
     status: 'En proyecto (2025)',
     client: 'Privado',
     area: '',
-    architects: '',
     summary:
       'La segunda casa en Hacienda Chicureo se escalona sobre un terreno en pendiente.',
     description: [
@@ -957,7 +918,6 @@ export const projects: Project[] = [
     status: 'En construcción (2025)',
     client: 'Privado',
     area: '',
-    architects: '',
     summary:
       'En una ladera de Pucón, la casa se apoya en el terreno por un extremo y se eleva sobre soportes diagonales por el otro.',
     description: [
@@ -978,7 +938,6 @@ export const projects: Project[] = [
     status: 'En construcción (2025)',
     client: 'Privado',
     area: '',
-    architects: '',
     summary:
       'En Panguipulli, una sucesión de apoyos en V sostiene la casa sobre la pendiente.',
     description: [
@@ -999,7 +958,6 @@ export const projects: Project[] = [
     status: 'En construcción (2025)',
     client: 'BSS Primaria',
     area: '',
-    architects: '',
     summary:
       'En Quilicura, una fachada de celosías verticales se extiende frente a la nave de los talleres de BSS Primaria.',
     description: [
@@ -1020,7 +978,6 @@ export const projects: Project[] = [
     status: 'Construido',
     client: 'D-Layout SpA',
     area: '',
-    architects: '',
     summary:
       'Un ventanal de doble altura deja ver la escalera interior desde el acceso a las oficinas de D-Layout en Lampa.',
     description: [
@@ -1041,7 +998,6 @@ export const projects: Project[] = [
     status: 'Construida',
     client: 'Sodimac S.A.',
     area: '24.226 m²',
-    architects: '',
     summary:
       'La bodega robotizada del Centro de Distribución Lo Espejo de Sodimac ocupa 24.226 m² en Cerrillos.',
     description: [
@@ -1138,11 +1094,14 @@ export function getProjectBySlug(slug: string | undefined): Project | undefined 
   return projects.find((p) => p.slug === slug);
 }
 
-export function getAdjacentProjects(slug: string): { prev: Project; next: Project } {
-  const sorted = getSortedProjects();
-  const idx = sorted.findIndex((p) => p.slug === slug);
-  const safeIdx = idx === -1 ? 0 : idx;
-  const prev = sorted[(safeIdx - 1 + sorted.length) % sorted.length];
-  const next = sorted[(safeIdx + 1) % sorted.length];
-  return { prev, next };
+export function getAdjacentProjects(project: Project) {
+  const category = getProjectsByCategory(project.category);
+  const index = category.findIndex((item) => item.slug === project.slug);
+  if (index < 0) return [];
+
+  // En los extremos, tomar los dos vecinos disponibles del mismo lado.
+  const start = Math.max(0, Math.min(index - 1, category.length - 3));
+  return category.slice(start, start + 3)
+    .map((item, i) => ({ project: item, offset: start + i - index }))
+    .filter(({ offset }) => offset !== 0);
 }

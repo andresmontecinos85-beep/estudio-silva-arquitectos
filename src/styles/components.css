@@ -1626,6 +1626,10 @@
   color: #ffffff;
 }
 
+.split-nav-card:only-child {
+  grid-column: 1 / -1;
+}
+
 .split-nav-card img {
   position: absolute;
   inset: 0;
