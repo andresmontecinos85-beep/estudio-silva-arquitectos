@@ -1014,9 +1014,9 @@ export const projects: Project[] = [
     category: 'interiorismo',
     categoryLabel: 'Interiorismo',
     location: 'Viña del Mar',
-    year: '',
+    year: '2026',
     status: 'Propuesta',
-    client: '',
+    client: 'Inmobiliaria Bezanilla',
     area: '',
     summary:
       'En el departamento piloto del piso 15 del Edificio Arboleda, el estar y el comedor se abren a una terraza de borde curvo.',

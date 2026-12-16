@@ -61,7 +61,7 @@ export function ProjectDetailPage() {
     ['Año / Estado', [project.status, project.year].filter(Boolean).join(' · ')],
     ['Ubicación', project.location],
     ['Mandante', project.client],
-    ['Superficie', project.area],
+    ['Superficie', project.category === 'interiorismo' ? '' : project.area],
   ].filter(([, value]) => value);
 
   return (
