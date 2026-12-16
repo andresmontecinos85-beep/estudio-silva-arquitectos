@@ -350,6 +350,13 @@
     ],
     "edificio-alto-lilenes": [
       {
+        "src": "/media/projects/edificio-alto-lilenes/portada-populus.webp",
+        "width": 2660,
+        "height": 1330,
+        "highRes": true,
+        "framing": "panorama"
+      },
+      {
         "src": "/media/projects/edificio-alto-lilenes/01.webp",
         "width": 1071,
         "height": 1468,

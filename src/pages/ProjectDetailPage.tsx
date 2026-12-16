@@ -74,6 +74,7 @@ export function ProjectDetailPage() {
           data-pswp-width={heroMedia.width}
           data-pswp-height={heroMedia.height}
           className="project-hero-full"
+          data-framing={heroMedia.framing}
           aria-label={`Ampliar fotografía principal de ${project.title}`}
         >
           <img

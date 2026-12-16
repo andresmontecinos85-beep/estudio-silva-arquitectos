@@ -17,6 +17,7 @@ export interface MediaItem {
   width: number;
   height: number;
   highRes?: boolean;
+  framing?: 'panorama';
 }
 
 export interface Project {
