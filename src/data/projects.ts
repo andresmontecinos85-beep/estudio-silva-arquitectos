@@ -912,7 +912,7 @@ export const projects: Project[] = [
     slug: 'casa-mirador-del-lago',
     order: 36,
     featured: false,
-    title: 'Casa Panez',
+    title: 'Casa Mirador del Lago',
     category: 'casas',
     categoryLabel: 'Casas',
     location: 'Pucón',
@@ -922,7 +922,7 @@ export const projects: Project[] = [
     clientLabel: 'Propietario',
     area: '',
     summary:
-      'En Pucón, la Casa Panez se organiza en varios volúmenes escalonados que siguen la pendiente del terreno.',
+      'En Pucón, la Casa Mirador del Lago se organiza en varios volúmenes escalonados que siguen la pendiente del terreno.',
     description: [
       'Una escalera exterior atraviesa el jardín y conecta el acceso con las terrazas. Las pasarelas de madera rodean los árboles y enlazan los distintos niveles de la casa.',
     ],
