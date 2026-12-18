@@ -35,6 +35,7 @@ export interface Project {
   year: string;
   status: string;
   client: string;
+  clientLabel?: 'Mandante' | 'Propietario';
   area: string;
   summary: string;
   description: string[];
@@ -911,18 +912,19 @@ export const projects: Project[] = [
     slug: 'casa-mirador-del-lago',
     order: 36,
     featured: false,
-    title: 'Casa Mirador del Lago',
+    title: 'Casa Panez',
     category: 'casas',
     categoryLabel: 'Casas',
     location: 'Pucón',
     year: '',
     status: 'En construcción (2025)',
-    client: 'Privado',
+    client: 'Julio Panez',
+    clientLabel: 'Propietario',
     area: '',
     summary:
-      'En una ladera de Pucón, la casa se apoya en el terreno por un extremo y se eleva sobre soportes diagonales por el otro.',
+      'En Pucón, la Casa Panez se organiza en varios volúmenes escalonados que siguen la pendiente del terreno.',
     description: [
-      'Una terraza recorre el nivel superior. La pérgola prolonga la cubierta frente a los ventanales y deja pasar la luz entre sus vigas.',
+      'Una escalera exterior atraviesa el jardín y conecta el acceso con las terrazas. Las pasarelas de madera rodean los árboles y enlazan los distintos niveles de la casa.',
     ],
     coverImage: getCover('casa-mirador-del-lago'),
     gallery: getGallery('casa-mirador-del-lago'),

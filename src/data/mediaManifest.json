@@ -1387,9 +1387,69 @@
     ],
     "casa-mirador-del-lago": [
       {
-        "src": "/media/projects/casa-mirador-del-lago/01.webp",
-        "width": 1771,
-        "height": 888,
+        "src": "/media/projects/casa-mirador-del-lago/panez-01.webp",
+        "width": 1536,
+        "height": 1024,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/casa-mirador-del-lago/panez-02.webp",
+        "width": 1536,
+        "height": 1024,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/casa-mirador-del-lago/panez-03.webp",
+        "width": 1536,
+        "height": 1024,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/casa-mirador-del-lago/panez-04.webp",
+        "width": 1536,
+        "height": 1024,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/casa-mirador-del-lago/panez-05.webp",
+        "width": 1536,
+        "height": 1024,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/casa-mirador-del-lago/panez-06.webp",
+        "width": 1536,
+        "height": 1024,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/casa-mirador-del-lago/panez-07.webp",
+        "width": 1536,
+        "height": 1024,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/casa-mirador-del-lago/panez-08.webp",
+        "width": 1536,
+        "height": 1024,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/casa-mirador-del-lago/panez-09.webp",
+        "width": 1536,
+        "height": 1024,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/casa-mirador-del-lago/panez-10.webp",
+        "width": 1536,
+        "height": 1024,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/casa-mirador-del-lago/panez-11.webp",
+        "width": 1536,
+        "height": 1024,
         "highRes": true
       }
     ],
