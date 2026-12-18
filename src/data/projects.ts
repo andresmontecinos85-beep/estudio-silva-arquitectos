@@ -878,7 +878,8 @@ export const projects: Project[] = [
     location: 'Hacienda Chicureo',
     year: '2011',
     status: 'Construida',
-    client: 'Privado',
+    client: 'Daniel Angulo',
+    clientLabel: 'Propietario',
     area: '',
     summary:
       'Una terraza cubierta une los recintos de la casa con el jardín y la piscina en Hacienda Chicureo.',
@@ -898,7 +899,8 @@ export const projects: Project[] = [
     location: 'Hacienda Chicureo',
     year: '',
     status: 'En proyecto (2025)',
-    client: 'Privado',
+    client: 'Daniel Angulo',
+    clientLabel: 'Propietario',
     area: '',
     summary:
       'La segunda casa en Hacienda Chicureo se escalona sobre un terreno en pendiente.',
