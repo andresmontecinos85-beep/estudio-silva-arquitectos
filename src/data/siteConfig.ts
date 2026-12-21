@@ -44,9 +44,24 @@ export const siteConfig = {
   foundedYear: 2015,
   copyrightYear: 2026,
   tagline: 'Arquitectura y Diseño Integral',
-  heroHeadline: 'Desde la idea hasta la obra construida. Tu proyecto lo hacemos realidad.',
+  navigation: [
+    { label: 'Estudio', to: '/#estudio' },
+    { label: 'Proyectos', to: '/proyectos' },
+    { label: 'Contacto', to: '/contacto' },
+  ],
+  heroHeadline: 'Diseñamos tu proyecto y lo hacemos realidad.',
   manifesto:
-    'Desde el año 2015 nos hemos dedicado al desarrollo integral de proyectos de Arquitectura y Diseño en las más diversas áreas. Somos profesionales con vasta experiencia, enriquecida con un perfil común de servicio y que, sumado a la búsqueda de nuevas tendencias, nos hemos mantenido en la vanguardia de nuestro quehacer.',
+    'En Estudio Silva Arquitectos diseñamos desde viviendas y espacios interiores hasta centros comerciales, oficinas y edificios de salud.',
+  approach:
+    'Desde nuestra oficina en Santiago desarrollamos proyectos en distintas regiones de Chile. Cada proyecto comienza con una conversación sobre quiénes usarán el espacio y cómo lo habitarán. Estudiamos el terreno, la luz y los recorridos para traducir esas necesidades en planos, modelos y detalles de arquitectura.',
+  clients: [
+    { name: 'Bezanilla Inmobiliaria', logo: 'bezanilla.jpg' },
+    { name: 'Mallplaza', logo: 'mallplaza.png' },
+    { name: 'Sodimac', logo: 'sodimac.svg' },
+    { name: 'IKEA', logo: 'ikea.svg' },
+    { name: 'GS1 Chile', logo: 'gs1.png' },
+    { name: 'ING', logo: 'ing.svg' },
+  ],
   quote: {
     text: '«La arquitectura es un diálogo constante entre el territorio, el programa y las personas que habitan cada espacio.»',
     author: 'Patricio Silva P. & Ricardo Hernández S. — Socios Directores',
@@ -103,10 +118,10 @@ export const siteConfig = {
     },
   ] satisfies HeroSlide[],
   stats: [
-    { value: 38, suffix: '+', label: 'Proyectos y obras desarrolladas' },
-    { value: 500, suffix: 'K+', label: 'm² proyectados y construidos' },
+    { value: 38, suffix: '+', label: 'Proyectos de arquitectura' },
+    { value: 500, suffix: 'K+', label: 'm² proyectados' },
     { value: 10, suffix: '+', label: 'Años como Estudio Silva' },
-    { value: 6, suffix: '', label: 'Áreas de especialidad' },
+    { value: 9, suffix: '', label: 'Tipologías de proyectos' },
   ] satisfies StatItem[],
   teamPhoto: {
     ...mediaManifest.studio.team,
@@ -137,9 +152,9 @@ export const siteConfig = {
     },
     {
       number: '02',
-      title: 'Visión inmobiliaria y constructiva',
+      title: 'Estudio del terreno y la normativa',
       description:
-        'Más de dos décadas de experiencia colaborando con las principales inmobiliarias, grupos retail e instituciones del país, optimizando cabidas, normativas y constructibilidad.',
+        'Estudiamos la normativa, la cabida y las condiciones del terreno para comparar alternativas de diseño con cada cliente.',
       image: assetUrl('/media/projects/centro-comercial-open-kennedy/01.webp'),
       imageAlt: 'Fachada Centro Comercial Open Kennedy',
     },
@@ -155,7 +170,7 @@ export const siteConfig = {
       number: '04',
       title: 'Vanguardia espacial, material y visual',
       description:
-        'Integramos modelado BIM, coordinación de especialidades y visualización arquitectónica avanzada para validar decisiones de diseño antes y durante la ejecución en obra.',
+        'Integramos modelado BIM, coordinación de especialidades y visualización arquitectónica avanzada para validar decisiones de diseño desde el anteproyecto.',
       image: assetUrl('/media/projects/edificio-balmaceda/01.webp'),
       imageAlt: 'Edificio Balmaceda en Reñaca',
     },
@@ -164,17 +179,17 @@ export const siteConfig = {
     {
       question: '¿Qué servicios abarca un proyecto integral en Estudio Silva Arquitectos?',
       answer:
-        'Acompañamos el ciclo completo: estudios de cabida y factibilidad normativa, anteproyecto arquitectónico, tramitación de permisos municipales y sectoriales, desarrollo de proyecto ejecutivo, coordinación de especialidades y supervisión arquitectónica en obra.',
+        'Estudiamos la cabida y la normativa del terreno, diseñamos el anteproyecto y desarrollamos los planos y detalles de arquitectura. También coordinamos las especialidades y tramitamos los permisos del proyecto.',
     },
     {
       question: '¿En qué tipologías de edificios tienen mayor experiencia?',
       answer:
-        'Nuestro portafolio concentra seis grandes líneas: centros comerciales y strip centers, edificios de vivienda en altura, infraestructura hospitalaria y clínica, edificios corporativos de oficinas, hoteles y centros de entretenimiento, además de habilitaciones interiores.',
+        'Diseñamos viviendas, casas, centros comerciales, tiendas, oficinas, hoteles y espacios interiores. También desarrollamos proyectos de salud, industria y logística.',
     },
     {
       question: '¿Cómo trabajan con inmobiliarias, empresas e instituciones?',
       answer:
-        'Cada encargo cuenta con participación directa de los arquitectos socios junto al equipo de diseño y proyectistas, manteniendo mesas técnicas semanales, control de presupuestos y coordinación estrecha con calculistas, constructores e inspectores técnicos.',
+        'Los arquitectos socios participan en las reuniones de diseño junto a los proyectistas. Revisamos con el cliente las alternativas de distribución, los materiales y los planos de cada etapa.',
     },
     {
       question: '¿Cómo podemos cotizar o presentar un nuevo terreno o habilitación?',

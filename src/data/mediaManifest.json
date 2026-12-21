@@ -713,27 +713,25 @@
         "highRes": false
       }
     ],
-    "casinos-hoteles-dreams-temuco-valdivia-y-punta-arenas": [
+    "hotel-dreams-valdivia": [
       {
         "src": "/media/projects/casinos-hoteles-dreams-temuco-valdivia-y-punta-arenas/01.webp",
         "width": 1533,
         "height": 1026,
         "highRes": true
-      },
+      }
+    ],
+    "hotel-dreams-temuco": [
       {
         "src": "/media/projects/casinos-hoteles-dreams-temuco-valdivia-y-punta-arenas/02.webp",
         "width": 1637,
         "height": 961,
         "highRes": true
-      },
+      }
+    ],
+    "hotel-dreams-punta-arenas": [
       {
         "src": "/media/projects/casinos-hoteles-dreams-temuco-valdivia-y-punta-arenas/03.webp",
-        "width": 1533,
-        "height": 1026,
-        "highRes": true
-      },
-      {
-        "src": "/media/projects/casinos-hoteles-dreams-temuco-valdivia-y-punta-arenas/04.webp",
         "width": 1533,
         "height": 1026,
         "highRes": true

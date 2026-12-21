@@ -1,29 +1,24 @@
 import { useEffect, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { ChevronDown, X } from 'lucide-react';
+import { X } from 'lucide-react';
 import { BrandLogo } from './BrandLogo';
 import { DualButton } from './DualButton';
-import { serviceAreas } from '../data/services';
 import { siteConfig } from '../data/siteConfig';
 import { assetUrl } from '../utils/assetUrl';
 
 export function Navbar() {
   const location = useLocation();
   const [isOpen, setIsOpen] = useState(false);
-  const [servicesOpen, setServicesOpen] = useState(true);
   const [scrolledPastHero, setScrolledPastHero] = useState(false);
 
-  // Home, Project Detail, and Service Detail start with full-bleed dark hero photography
-  const hasDarkHero =
-    location.pathname === '/' ||
-    location.pathname.startsWith('/proyectos/') ||
-    location.pathname.startsWith('/servicios/');
+  const hasDarkHero = location.pathname === '/' || location.pathname.startsWith('/proyectos/');
 
   useEffect(() => {
+    const header = document.querySelector<HTMLElement>('.navbar');
     const projectHero = document.querySelector<HTMLElement>('.project-hero-full');
     const checkScroll = () => {
       const threshold = projectHero
-        ? projectHero.offsetHeight - 64
+        ? projectHero.offsetHeight - (header?.offsetHeight ?? 0)
         : hasDarkHero ? Math.max(window.innerHeight * 0.68, 360) : 10;
       setScrolledPastHero(window.scrollY > threshold);
     };
@@ -51,6 +46,24 @@ export function Navbar() {
 
   const isOnHero = hasDarkHero && !scrolledPastHero;
 
+  const links = siteConfig.navigation.map(({ label, to }) => {
+    const active = to.includes('#')
+      ? to === location.pathname + location.hash
+      : location.pathname.startsWith(to);
+    return (
+      <Link
+        key={to}
+        to={to}
+        className={`u-underline-link ${active ? 'is-active' : ''}`}
+        aria-current={active ? 'location' : undefined}
+        onClick={() => setIsOpen(false)}
+      >
+        <span>{label}</span>
+        <span className="u-underline-bar" />
+      </Link>
+    );
+  });
+
   return (
     <>
       <header className={`navbar ${isOnHero ? 'navbar--on-hero' : 'navbar--on-light'}`}>
@@ -59,8 +72,8 @@ export function Navbar() {
             <img
               src={assetUrl('/media/brand/isotipo.webp')}
               alt="Estudio Silva Arquitectos"
-              width={44}
-              height={44}
+              width={80}
+              height={80}
               decoding="async"
               className="navbar__isotipo"
             />
@@ -68,27 +81,7 @@ export function Navbar() {
 
           <div className="navbar__right">
             <nav className="navbar__quick-links" aria-label="Navegación principal">
-              <Link
-                to="/proyectos"
-                className={`u-underline-link ${location.pathname === '/proyectos' ? 'is-active' : ''}`}
-              >
-                <span>Portafolio</span>
-                <span className="u-underline-bar" />
-              </Link>
-              <Link
-                to="/servicios/centros-comerciales"
-                className={`u-underline-link ${location.pathname.startsWith('/servicios/') ? 'is-active' : ''}`}
-              >
-                <span>Especialidades</span>
-                <span className="u-underline-bar" />
-              </Link>
-              <Link
-                to="/contacto"
-                className={`u-underline-link ${location.pathname === '/contacto' ? 'is-active' : ''}`}
-              >
-                <span>Contacto</span>
-                <span className="u-underline-bar" />
-              </Link>
+              {links}
             </nav>
 
             <button
@@ -117,6 +110,7 @@ export function Navbar() {
         className={`nav-drawer ${isOpen ? 'is-open' : ''}`}
         aria-label="Menú de navegación"
         aria-hidden={!isOpen}
+        inert={!isOpen}
       >
         <div>
           <div className="nav-drawer__top">
@@ -134,75 +128,9 @@ export function Navbar() {
           </div>
 
           <ul className="nav-drawer__list">
-            <li className="nav-drawer__item">
-              <Link
-                to="/"
-                className={`u-underline-link ${location.pathname === '/' ? 'is-active' : ''}`}
-                onClick={() => setIsOpen(false)}
-              >
-                <span>Inicio</span>
-                <span className="u-underline-bar" />
-              </Link>
-            </li>
-            <li className="nav-drawer__item">
-              <Link
-                to="/proyectos"
-                className={`u-underline-link ${location.pathname === '/proyectos' ? 'is-active' : ''}`}
-                onClick={() => setIsOpen(false)}
-              >
-                <span>Portafolio</span>
-                <span className="u-underline-bar" />
-              </Link>
-            </li>
-            <li className="nav-drawer__item">
-              <button
-                type="button"
-                className="nav-drawer__toggle"
-                aria-expanded={servicesOpen}
-                onClick={() => setServicesOpen((prev) => !prev)}
-              >
-                <span>Especialidades</span>
-                <ChevronDown
-                  size={22}
-                  strokeWidth={1.6}
-                  className={`nav-drawer__chevron ${servicesOpen ? 'is-open' : ''}`}
-                />
-              </button>
-              <div className={`nav-drawer__sublist ${servicesOpen ? 'is-open' : ''}`}>
-                <div className="nav-drawer__sublist-inner">
-                  {serviceAreas.map((area) => (
-                    <Link
-                      key={area.slug}
-                      to={`/servicios/${area.slug}`}
-                      className="nav-drawer__sublink"
-                      onClick={() => setIsOpen(false)}
-                    >
-                      {area.title}
-                    </Link>
-                  ))}
-                </div>
-              </div>
-            </li>
-            <li className="nav-drawer__item">
-              <Link
-                to="/#estudio"
-                className="u-underline-link"
-                onClick={() => setIsOpen(false)}
-              >
-                <span>El Estudio</span>
-                <span className="u-underline-bar" />
-              </Link>
-            </li>
-            <li className="nav-drawer__item">
-              <Link
-                to="/contacto"
-                className={`u-underline-link ${location.pathname === '/contacto' ? 'is-active' : ''}`}
-                onClick={() => setIsOpen(false)}
-              >
-                <span>Contacto</span>
-                <span className="u-underline-bar" />
-              </Link>
-            </li>
+            {links.map((link) => (
+              <li key={link.key} className="nav-drawer__item">{link}</li>
+            ))}
           </ul>
         </div>
 

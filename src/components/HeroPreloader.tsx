@@ -14,7 +14,7 @@ export function HeroPreloader({ heroImage, onReady }: HeroPreloaderProps) {
   const [done, setDone] = useState<boolean>(() => {
     if (introPlayedInSession) return true;
     if (typeof window !== 'undefined') {
-      return window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      return Boolean(window.location.hash) || window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     }
     return false;
   });

@@ -173,7 +173,7 @@ export function HomePage() {
             style={{ transitionDelay: heroReady ? '200ms' : '0ms' }}
           >
             <div>
-              <div>38+ OBRAS Y PROYECTOS</div>
+              <div>38+ PROYECTOS</div>
               <div>500.000+ M² PROYECTADOS</div>
             </div>
 
@@ -215,7 +215,7 @@ export function HomePage() {
       <section className="section-portfolio">
         <div className="section-header-center">
           <p className="u-eyebrow" style={{ marginBottom: '0.75rem' }}>
-            Obra seleccionada
+            Selección del estudio
           </p>
           <h2 className="u-h2">Proyectos Destacados</h2>
         </div>
@@ -232,9 +232,10 @@ export function HomePage() {
         <div className="container-wide">
           <div className="about-manifesto">
             <p className="u-eyebrow" style={{ marginBottom: '1rem' }}>
-              El Estudio — Desde {siteConfig.foundedYear}
+              Estudio · Desde {siteConfig.foundedYear}
             </p>
             <h2 className="u-h2">{siteConfig.manifesto}</h2>
+            <p className="u-body-lg about-history">{siteConfig.approach}</p>
           </div>
 
           <div ref={statsRef} className="stats-grid">
@@ -265,13 +266,7 @@ export function HomePage() {
             </div>
 
             <div>
-              <p className="u-eyebrow" style={{ marginBottom: '0.65rem' }}>
-                Equipo profesional
-              </p>
-              <h3 className="u-h3">
-                Arquitectos socios, diseñadores y proyectistas con trayectoria compartida
-              </h3>
-
+              <h3 className="u-h3">Nuestro equipo</h3>
               <div className="team-groups">
                 {siteConfig.teamGroups.map((group) => (
                   <div key={group.role} className="team-group">
@@ -281,6 +276,18 @@ export function HomePage() {
                 ))}
               </div>
             </div>
+          </div>
+
+          <div className="studio-clients">
+            <h3 className="u-h3">Nuestros Clientes</h3>
+            <p className="u-body-lg">Hemos trabajado con…</p>
+            <ul className="client-logos">
+              {siteConfig.clients.map(({ name, logo }) => (
+                <li key={logo}>
+                  <img src={assetUrl(`/media/clients/${logo}`)} alt={name} loading="lazy" />
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
       </section>

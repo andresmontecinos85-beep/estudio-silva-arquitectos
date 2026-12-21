@@ -44,6 +44,11 @@
 /* ============================================================
    NAVBAR & DRAWER
    ============================================================ */
+:root {
+  --header-logo-size: clamp(68px, 6vw, 84px);
+  --header-height: calc(var(--header-logo-size) + 1rem + 1px);
+}
+
 .navbar {
   position: fixed;
   top: 0;
@@ -89,8 +94,8 @@
 
 .navbar__isotipo {
   display: block;
-  width: 44px;
-  height: 44px;
+  width: var(--header-logo-size);
+  height: auto;
   aspect-ratio: 1 / 1;
   object-fit: cover;
   border-radius: var(--radius-none);
@@ -228,57 +233,13 @@
   line-height: 1.25;
 }
 
-.nav-drawer__toggle {
-  width: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  font: inherit;
-  text-align: left;
-  padding-block: 0.15rem;
+.nav-drawer__top > a {
+  min-width: 0;
+  margin-right: 1rem;
 }
 
-.nav-drawer__chevron {
-  transition: transform 280ms var(--ease-editorial);
-}
-
-.nav-drawer__chevron.is-open {
-  transform: rotate(180deg);
-}
-
-.nav-drawer__sublist {
-  display: grid;
-  grid-template-rows: 0fr;
-  transition: grid-template-rows 340ms var(--ease-editorial);
-}
-
-.nav-drawer__sublist.is-open {
-  grid-template-rows: 1fr;
-}
-
-.nav-drawer__sublist-inner {
-  overflow: hidden;
-  display: flex;
-  flex-direction: column;
-  gap: 0.55rem;
-  padding-left: 0.25rem;
-}
-
-.nav-drawer__sublist.is-open .nav-drawer__sublist-inner {
-  padding-top: 0.75rem;
-  padding-bottom: 0.5rem;
-}
-
-.nav-drawer__sublink {
-  font-family: var(--font-sans);
-  font-size: 0.95rem;
-  font-weight: 400;
-  color: var(--ink-secondary);
-  transition: color 200ms ease;
-}
-
-.nav-drawer__sublink:hover {
-  color: var(--ink-primary);
+.nav-drawer__top .burger-btn {
+  flex-shrink: 0;
 }
 
 .nav-drawer__footer {
@@ -592,6 +553,31 @@
 
 .hero-text {
   max-width: 780px;
+}
+
+@media (max-width: 639px) {
+  .shade-hero {
+    background: linear-gradient(180deg, transparent 5%, rgba(0, 0, 0, 0.46) 42%, rgba(0, 0, 0, 0.8));
+  }
+
+  .hero-text .u-h1 {
+    font-size: clamp(1.625rem, 7.2vw, 2rem);
+    font-weight: 400;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+}
+
+@media (max-width: 375px) {
+  .hero-actions .u-btn {
+    padding-inline: 1.25rem;
+  }
+
+  .hero-content .hero-tysha-telemetry {
+    font-size: clamp(0.575rem, 2.9vw, 0.68rem);
+    column-gap: 0.5rem;
+  }
 }
 
 .hero-eyebrow {
@@ -929,12 +915,56 @@
    STUDIO INTRO, STATS & TEAM
    ============================================================ */
 .section-about {
+  scroll-margin-top: var(--header-height);
   padding-block: var(--section-space-lg);
   border-top: 1px solid var(--border-subtle);
 }
 
 .about-manifesto {
   max-width: 1080px;
+}
+
+.about-history {
+  max-width: 68ch;
+  margin-top: 1.5rem;
+}
+
+.studio-clients {
+  margin-top: var(--section-space-md);
+  padding-top: var(--section-space-md);
+  border-top: 1px solid var(--border-subtle);
+}
+
+.studio-clients p {
+  margin-top: 0.5rem;
+}
+
+.client-logos {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  align-items: center;
+  gap: 2rem;
+  margin-top: 2.5rem;
+}
+
+.client-logos img {
+  width: 100%;
+  max-width: 9rem;
+  height: 4.5rem;
+  margin-inline: auto;
+  object-fit: contain;
+}
+
+@media (min-width: 600px) {
+  .client-logos {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 1050px) {
+  .client-logos {
+    grid-template-columns: repeat(6, 1fr);
+  }
 }
 
 .stats-grid {
@@ -1783,7 +1813,7 @@
 .contacts-split {
   display: grid;
   grid-template-columns: 1fr;
-  padding-top: 4.5rem;
+  padding-top: var(--header-height);
 }
 
 @media (min-width: 1024px) {

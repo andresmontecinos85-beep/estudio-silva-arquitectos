@@ -61,25 +61,30 @@ export function ProjectMosaic({ projects }: ProjectMosaicProps) {
 
   return (
     <div ref={gridRef} className="mosaic-grid">
-      {projects.map((project, index) => (
-        <Link
-          key={project.slug}
-          to={`/proyectos/${project.slug}`}
-          className={`mosaic-tile ${getTileSpanClass(index, projects.length)}`}
-        >
-          <img
-            src={project.coverImage}
-            alt={`${project.title} — ${project.location}`}
-            className="mosaic-tile__img"
-            loading={index < 4 ? 'eager' : 'lazy'}
-          />
-          <div className="mosaic-tile__scrim" aria-hidden="true" />
-          <div className="mosaic-tile__caption">
-            <h3 className="mosaic-tile__title">{project.title}</h3>
-            <span className="mosaic-tile__location">{project.location}</span>
-          </div>
-        </Link>
-      ))}
+      {projects.map((project, index) => {
+        const cover = project.gallery.find((image) => image.src === project.coverImage);
+        return (
+          <Link
+            key={project.slug}
+            to={`/proyectos/${project.slug}`}
+            className={`mosaic-tile ${getTileSpanClass(index, projects.length)}`}
+          >
+            <img
+              src={project.coverImage}
+              width={cover?.width}
+              height={cover?.height}
+              alt={`${project.title} — ${project.location}`}
+              className="mosaic-tile__img"
+              loading={index < 4 ? 'eager' : 'lazy'}
+            />
+            <div className="mosaic-tile__scrim" aria-hidden="true" />
+            <div className="mosaic-tile__caption">
+              <h3 className="mosaic-tile__title">{project.title}</h3>
+              <span className="mosaic-tile__location">{project.location}</span>
+            </div>
+          </Link>
+        );
+      })}
     </div>
   );
 }

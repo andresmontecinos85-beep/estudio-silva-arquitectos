@@ -8,6 +8,7 @@ gsap.registerPlugin(ScrollTrigger);
 
 export function SmoothScrollProvider({ children }: { children: ReactNode }) {
   const location = useLocation();
+  const anchorKey = location.hash && location.key;
   const lenisRef = useRef<Lenis | null>(null);
 
   useEffect(() => {
@@ -39,12 +40,12 @@ export function SmoothScrollProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     if (location.hash) {
-      const target = document.querySelector(location.hash);
+      const target = document.getElementById(location.hash.slice(1));
       if (target) {
-        window.setTimeout(() => {
-          target.scrollIntoView({ behavior: 'smooth' });
-        }, 80);
-        return;
+        const frame = requestAnimationFrame(() => {
+          target.scrollIntoView({ behavior: 'instant' });
+        });
+        return () => cancelAnimationFrame(frame);
       }
     }
 
@@ -59,7 +60,7 @@ export function SmoothScrollProvider({ children }: { children: ReactNode }) {
     }, 120);
 
     return () => window.clearTimeout(timer);
-  }, [location.pathname, location.hash]);
+  }, [location.pathname, location.hash, anchorKey]);
 
   return <>{children}</>;
 }

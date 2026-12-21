@@ -7,7 +7,7 @@ import { SiteStatusGate } from './components/SiteStatusGate';
 import { HomePage } from './pages/HomePage';
 import { PortfolioPage } from './pages/PortfolioPage';
 import { ProjectDetailPage } from './pages/ProjectDetailPage';
-import { ServiceDetailPage } from './pages/ServiceDetailPage';
+import { CATEGORY_FILTERS } from './data/projects';
 import { ContactPage } from './pages/ContactPage';
 
 export default function App() {
@@ -21,8 +21,18 @@ export default function App() {
           <Routes>
             <Route path="/" element={<HomePage />} />
             <Route path="/proyectos" element={<PortfolioPage />} />
+            <Route
+              path="/proyectos/casinos-hoteles-dreams-temuco-valdivia-y-punta-arenas"
+              element={<Navigate to="/proyectos?categoria=hoteles" replace />}
+            />
             <Route path="/proyectos/:slug" element={<ProjectDetailPage />} />
-            <Route path="/servicios/:slug" element={<ServiceDetailPage />} />
+            {CATEGORY_FILTERS.map(({ key }) => (
+              <Route
+                key={key}
+                path={`/servicios/${key}`}
+                element={<Navigate to={`/proyectos?categoria=${key}`} replace />}
+              />
+            ))}
             <Route path="/contacto" element={<ContactPage />} />
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>

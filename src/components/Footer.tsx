@@ -2,7 +2,6 @@ import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Instagram } from 'lucide-react';
 import { siteConfig } from '../data/siteConfig';
-import { serviceAreas } from '../data/services';
 import { DualButton } from './DualButton';
 import { BrandLogo } from './BrandLogo';
 
@@ -31,28 +30,10 @@ export function Footer() {
             <div>
               <p className="footer-col__heading">Navegación</p>
               <ul className="footer-col__list">
-                <li>
-                  <Link to="/proyectos" className="u-underline-link">
-                    <span>Portafolio</span>
-                    <span className="u-underline-bar" />
-                  </Link>
-                </li>
-                <li>
-                  <Link to="/#estudio" className="u-underline-link">
-                    <span>El Estudio</span>
-                    <span className="u-underline-bar" />
-                  </Link>
-                </li>
-                <li>
-                  <Link to="/contacto" className="u-underline-link">
-                    <span>Contacto</span>
-                    <span className="u-underline-bar" />
-                  </Link>
-                </li>
-                {serviceAreas.slice(0, 3).map((s) => (
-                  <li key={s.slug}>
-                    <Link to={`/servicios/${s.slug}`} className="u-underline-link">
-                      <span>{s.shortTitle}</span>
+                {siteConfig.navigation.map(({ label, to }) => (
+                  <li key={to}>
+                    <Link to={to} className="u-underline-link">
+                      <span>{label}</span>
                       <span className="u-underline-bar" />
                     </Link>
                   </li>
