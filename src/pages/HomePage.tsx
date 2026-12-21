@@ -282,9 +282,18 @@ export function HomePage() {
             <h3 className="u-h3">Nuestros Clientes</h3>
             <p className="u-body-lg">Hemos trabajado con…</p>
             <ul className="client-logos">
-              {siteConfig.clients.map(({ name, logo }) => (
-                <li key={logo}>
-                  <img src={assetUrl(`/media/clients/${logo}`)} alt={name} loading="lazy" />
+              {siteConfig.clients.map(({ name, logo, darkBackground }) => (
+                <li key={name}>
+                  {logo ? (
+                    <img
+                      className={darkBackground ? 'client-logo--dark' : undefined}
+                      src={assetUrl(`/media/clients/${logo}`)}
+                      alt={name}
+                      loading="lazy"
+                    />
+                  ) : (
+                    <span>{name}</span>
+                  )}
                 </li>
               ))}
             </ul>

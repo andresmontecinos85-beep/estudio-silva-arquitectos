@@ -55,11 +55,19 @@ export const siteConfig = {
   approach:
     'Desde nuestra oficina en Santiago desarrollamos proyectos en distintas regiones de Chile. Cada proyecto comienza con una conversación sobre quiénes usarán el espacio y cómo lo habitarán. Estudiamos el terreno, la luz y los recorridos para traducir esas necesidades en planos, modelos y detalles de arquitectura.',
   clients: [
-    { name: 'Bezanilla Inmobiliaria', logo: 'bezanilla.jpg' },
-    { name: 'Mallplaza', logo: 'mallplaza.png' },
     { name: 'Sodimac', logo: 'sodimac.svg' },
+    { name: 'Falabella', logo: 'falabella.svg' },
+    { name: 'Tottus', logo: 'tottus.svg' },
     { name: 'IKEA', logo: 'ikea.svg' },
+    { name: 'H&M', logo: 'hm.webp' },
+    { name: 'Mallplaza', logo: 'mallplaza.png' },
     { name: 'GS1 Chile', logo: 'gs1.png' },
+    { name: 'B&B Bezanilla Inmobiliaria', logo: 'bezanilla.jpg' },
+    { name: 'Numancia Inmobiliaria', logo: 'numancia.webp', darkBackground: true },
+    { name: 'Icafal', logo: 'icafal.webp' },
+    { name: 'Ardac Grupo Inmobiliario', logo: 'ardac.webp' },
+    { name: 'D-Layout', logo: 'd-layout.webp' },
+    { name: 'BSS Primaria', logo: null },
     { name: 'ING', logo: 'ing.svg' },
   ],
   quote: {
