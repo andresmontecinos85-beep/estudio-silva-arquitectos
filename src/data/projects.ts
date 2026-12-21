@@ -139,7 +139,7 @@ export const projects: Project[] = [
     location: 'Reñaca · Concón, Viña del Mar',
     year: '2026',
     status: 'Proyecto',
-    client: 'Desarrollo Inmobiliario',
+    client: 'Inmobiliaria Bezanilla',
     area: 'Torre corporativa y zócalo comercial',
     summary:
       'Torre corporativa de oficinas de líneas contemporáneas con fachadas vidriadas de piso a cielo, desplazamientos volumétricos y un zócalo comercial activo.',
