@@ -981,6 +981,181 @@
     ],
     "edificio-nexo": [
       {
+        "src": "/media/projects/edificio-nexo/nexo-01.webp",
+        "width": 1537,
+        "height": 1023,
+        "highRes": true,
+        "framing": "full"
+      },
+      {
+        "src": "/media/projects/edificio-nexo/nexo-02.webp",
+        "width": 1537,
+        "height": 1023,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-nexo/nexo-03.webp",
+        "width": 1536,
+        "height": 1024,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-nexo/nexo-04.webp",
+        "width": 1537,
+        "height": 1023,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-nexo/nexo-05.webp",
+        "width": 1536,
+        "height": 1024,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-nexo/nexo-06.webp",
+        "width": 1536,
+        "height": 1024,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-nexo/nexo-07.webp",
+        "width": 1536,
+        "height": 1024,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-nexo/nexo-08.webp",
+        "width": 1536,
+        "height": 1024,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-nexo/nexo-09.webp",
+        "width": 1536,
+        "height": 1024,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-nexo/nexo-10.webp",
+        "width": 1537,
+        "height": 1023,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-nexo/nexo-11.webp",
+        "width": 1537,
+        "height": 1023,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-nexo/nexo-12.webp",
+        "width": 1448,
+        "height": 1086,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-nexo/nexo-13.webp",
+        "width": 1672,
+        "height": 941,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-nexo/nexo-14.webp",
+        "width": 1536,
+        "height": 1024,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-nexo/nexo-15.webp",
+        "width": 1537,
+        "height": 1023,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-nexo/nexo-16.webp",
+        "width": 1536,
+        "height": 1024,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-nexo/nexo-17.webp",
+        "width": 1536,
+        "height": 1024,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-nexo/nexo-18.webp",
+        "width": 1536,
+        "height": 1024,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-nexo/nexo-19.webp",
+        "width": 1536,
+        "height": 1024,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-nexo/nexo-20.webp",
+        "width": 1536,
+        "height": 1024,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-nexo/nexo-21.webp",
+        "width": 1536,
+        "height": 1024,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-nexo/nexo-22.webp",
+        "width": 1536,
+        "height": 1024,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-nexo/nexo-23.webp",
+        "width": 1536,
+        "height": 1024,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-nexo/nexo-24.webp",
+        "width": 1536,
+        "height": 1024,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-nexo/nexo-25.webp",
+        "width": 1536,
+        "height": 1024,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-nexo/nexo-26.webp",
+        "width": 1536,
+        "height": 1024,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-nexo/nexo-27.webp",
+        "width": 1536,
+        "height": 1024,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-nexo/vista-2.webp",
+        "width": 1613,
+        "height": 1210,
+        "highRes": true
+      },
+      {
+        "src": "/media/projects/edificio-nexo/vista-3.webp",
+        "width": 1613,
+        "height": 1210,
+        "highRes": true
+      },
+      {
         "src": "/media/projects/edificio-nexo/01.webp",
         "width": 1672,
         "height": 941,

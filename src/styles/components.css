@@ -1552,6 +1552,15 @@
 }
 
 
+/* Keep the full frame when a roof meets the upper edge of the image. */
+.project-hero-full[data-framing="full"],
+.project-hero-full[data-framing="full"] img {
+  height: auto;
+  min-height: 0;
+  max-height: none;
+  transform: none;
+}
+
 /* Preserve the full height of panoramic covers, including the roof on hover. */
 .project-hero-full[data-framing="panorama"] {
   height: max(50vw, min(82svh, 110vw));
