@@ -162,7 +162,6 @@ export function HomePage() {
                 style={{ transitionDelay: heroReady ? '140ms' : '0ms' }}
               >
                 <DualButton label="Portafolio" to="/proyectos" variant="glass" />
-                <DualButton label="Iniciar proyecto" to="/contacto" variant="light" />
               </div>
             </div>
           </div>
