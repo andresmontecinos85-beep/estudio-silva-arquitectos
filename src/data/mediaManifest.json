@@ -1065,11 +1065,11 @@
     ],
     "edificio-nexo": [
       {
-        "src": "/media/projects/edificio-nexo/nexo-01.webp",
-        "width": 1537,
-        "height": 1023,
+        "src": "/media/projects/edificio-nexo/nexo-panorama.webp",
+        "width": 1881,
+        "height": 836,
         "highRes": true,
-        "framing": "full"
+        "framing": "wide"
       },
       {
         "src": "/media/projects/edificio-nexo/nexo-02.webp",

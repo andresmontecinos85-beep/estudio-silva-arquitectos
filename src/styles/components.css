@@ -1552,13 +1552,25 @@
 }
 
 
-/* Keep the full frame when a roof meets the upper edge of the image. */
-.project-hero-full[data-framing="full"],
-.project-hero-full[data-framing="full"] img {
-  height: auto;
+/* Keep the roof and street in frame on wide covers. */
+.project-hero-full[data-framing="wide"] {
+  height: clamp(36vw, 76svh, 82vw);
+}
+
+.project-hero-full[data-framing="wide"] img {
+  height: 100%;
   min-height: 0;
   max-height: none;
+  object-position: 50% 72%;
   transform: none;
+}
+
+@media (max-width: 600px) {
+  .project-hero-full[data-framing="wide"] .project-hero-badge {
+    bottom: 0.5rem;
+    padding: 0.25rem 0.625rem;
+    font-size: 0.75rem;
+  }
 }
 
 /* Preserve the full height of panoramic covers, including the roof on hover. */
