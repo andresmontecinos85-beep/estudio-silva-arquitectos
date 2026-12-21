@@ -727,7 +727,7 @@ export const projects: Project[] = [
     slug: 'habilitacion-sucursal-prime-santander-titanium',
     order: 27,
     featured: false,
-    title: 'Sucursal Prime Santander — Titanium',
+    title: 'Sucursal Prime Santander',
     category: 'interiorismo',
     categoryLabel: 'Interiorismo',
     location: 'Las Condes, Santiago',
