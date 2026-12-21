@@ -561,17 +561,11 @@
   }
 
   .hero-text .u-h1 {
-    font-size: clamp(1.625rem, 7.2vw, 2rem);
+    font-size: min(7.2vw, 2rem);
     font-weight: 400;
     line-height: 1.15;
     letter-spacing: -0.02em;
     text-wrap: balance;
-  }
-}
-
-@media (max-width: 375px) {
-  .hero-actions .u-btn {
-    padding-inline: 1.25rem;
   }
 }
 
@@ -650,6 +644,75 @@
 
   .hero-grid {
     gap: 1rem;
+  }
+}
+
+@media (max-width: 639px) {
+  :root {
+    --hero-action-height: clamp(2.875rem, 11.87vw, 3.25rem);
+    --hero-action-bottom: max(clamp(1rem, 4.1vw, 1.125rem), env(safe-area-inset-bottom));
+    --hero-inset: min(6.67vw, 2rem);
+  }
+
+  .navbar:has(~ main .hero-section) {
+    --header-logo-size: clamp(4.25rem, 17.5vw, 4.8125rem);
+    padding-block: clamp(0.5rem, 2vw, 0.5625rem);
+  }
+
+  .hero-section {
+    height: 100dvh;
+    min-height: 20rem;
+  }
+
+  .hero-section .hero-content {
+    padding: 0 var(--hero-inset) var(--hero-action-bottom) 7.18vw;
+  }
+
+  .hero-eyebrow {
+    display: none;
+  }
+
+  .hero-grid {
+    gap: min(6.4vw, 1.75rem);
+  }
+
+  .hero-right {
+    width: 100%;
+    gap: min(5.48vw, 1.5rem);
+  }
+
+  .hero-logotipo {
+    width: min(46.6vw, 14rem);
+    justify-self: end;
+  }
+
+  .hero-actions {
+    padding-left: 1vw;
+  }
+
+  .hero-actions .u-btn {
+    width: clamp(6.25rem, 31.54vw, 9rem);
+    height: var(--hero-action-height);
+    padding-inline: 0;
+    font-size: clamp(0.9375rem, 3.85vw, 1.0625rem);
+  }
+
+  /* Alinea el contacto fijo con Portafolio al entrar en la portada. */
+  .whatsapp-float:has(~ main .hero-section) {
+    right: var(--hero-inset);
+    bottom: var(--hero-action-bottom);
+    height: var(--hero-action-height);
+    width: clamp(9.875rem, 46.15vw, 12.625rem);
+    justify-content: center;
+    gap: min(2.45vw, 0.675rem);
+    padding: 0;
+    font-size: clamp(0.8125rem, 3.33vw, 0.9375rem);
+    white-space: nowrap;
+  }
+
+  .whatsapp-float:has(~ main .hero-section) .whatsapp-float__icon {
+    width: 1.38em;
+    height: 1.38em;
   }
 }
 
