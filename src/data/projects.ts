@@ -140,7 +140,7 @@ export const projects: Project[] = [
     year: '2026',
     status: 'Proyecto',
     client: 'Inmobiliaria Bezanilla',
-    area: 'Torre corporativa y zócalo comercial',
+    area: '',
     summary:
       'Torre corporativa de oficinas de líneas contemporáneas con fachadas vidriadas de piso a cielo, desplazamientos volumétricos y un zócalo comercial activo.',
     description: [
