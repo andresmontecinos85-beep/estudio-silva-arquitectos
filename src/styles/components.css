@@ -980,21 +980,9 @@
   }
 }
 
-@media (min-width: 760px) {
-  .client-logos {
-    --columns: 4;
-  }
-}
-
 @media (min-width: 960px) {
   .client-logos {
-    --columns: 5;
-  }
-}
-
-@media (min-width: 1240px) {
-  .client-logos {
-    --columns: 7;
+    --columns: 6;
   }
 }
 

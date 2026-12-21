@@ -69,6 +69,10 @@ export const siteConfig = {
     { name: 'D-Layout', logo: 'd-layout.webp' },
     { name: 'BSS Primaria', logo: null },
     { name: 'ING', logo: 'ing.svg' },
+    { name: 'Banco Santander', logo: 'santander.png' },
+    { name: 'Dreams Hoteles International', logo: 'dreams.png' },
+    { name: 'PFZ Arquitectos (Pfeifer-Zurdo)', logo: 'pfz-arquitectos.webp' },
+    { name: 'Derco', logo: 'derco.svg', darkBackground: true },
   ],
   quote: {
     text: '«La arquitectura es un diálogo constante entre el territorio, el programa y las personas que habitan cada espacio.»',

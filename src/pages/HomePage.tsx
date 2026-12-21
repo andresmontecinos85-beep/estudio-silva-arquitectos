@@ -283,7 +283,7 @@ export function HomePage() {
             <p className="u-body-lg">Hemos trabajado con…</p>
             <ul className="client-logos">
               {siteConfig.clients.map(({ name, logo, darkBackground }) => (
-                <li key={name}>
+                <li key={name} title={name}>
                   {logo ? (
                     <img
                       className={darkBackground ? 'client-logo--dark' : undefined}
