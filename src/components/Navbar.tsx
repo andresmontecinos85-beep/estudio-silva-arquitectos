@@ -11,16 +11,19 @@ export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolledPastHero, setScrolledPastHero] = useState(false);
 
-  const hasDarkHero = location.pathname === '/' || location.pathname.startsWith('/proyectos/');
+  const hasDarkHero =
+    location.pathname === '/' ||
+    location.pathname.startsWith('/proyectos/') ||
+    location.pathname.startsWith('/estudios/');
 
   useEffect(() => {
     const header = document.querySelector<HTMLElement>('.navbar');
-    const projectHero = document.querySelector<HTMLElement>('.project-hero-full');
+    const projectHero = document.querySelector<HTMLElement>('.project-hero-full, .study-hero');
     const checkScroll = () => {
       const threshold = projectHero
-        ? projectHero.offsetHeight - (header?.offsetHeight ?? 0)
+        ? Math.max(0, projectHero.offsetHeight - (header?.offsetHeight ?? 0) - 4)
         : hasDarkHero ? Math.max(window.innerHeight * 0.68, 360) : 10;
-      setScrolledPastHero(window.scrollY > threshold);
+      setScrolledPastHero(window.scrollY >= threshold);
     };
 
     checkScroll();

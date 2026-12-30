@@ -1,0 +1,184 @@
+{
+  "centro-urbano-super-green": {
+    "hero-aerea": {
+      "src": "/media/studies/centro-urbano-super-green/hero-aerea.webp",
+      "width": 2400,
+      "height": 1350
+    },
+    "partido-acuarela": {
+      "src": "/media/studies/centro-urbano-super-green/partido-acuarela.webp",
+      "width": 1205,
+      "height": 828
+    },
+    "par-01-modelo": {
+      "src": "/media/studies/centro-urbano-super-green/par-01-modelo.webp",
+      "width": 1920,
+      "height": 1080
+    },
+    "par-01-habitado": {
+      "src": "/media/studies/centro-urbano-super-green/par-01-habitado.webp",
+      "width": 1365,
+      "height": 768
+    },
+    "par-02-modelo": {
+      "src": "/media/studies/centro-urbano-super-green/par-02-modelo.webp",
+      "width": 1920,
+      "height": 1080
+    },
+    "par-02-habitado": {
+      "src": "/media/studies/centro-urbano-super-green/par-02-habitado.webp",
+      "width": 1365,
+      "height": 768
+    },
+    "par-03-modelo": {
+      "src": "/media/studies/centro-urbano-super-green/par-03-modelo.webp",
+      "width": 1920,
+      "height": 1080
+    },
+    "par-03-habitado": {
+      "src": "/media/studies/centro-urbano-super-green/par-03-habitado.webp",
+      "width": 1365,
+      "height": 768
+    },
+    "par-04-modelo": {
+      "src": "/media/studies/centro-urbano-super-green/par-04-modelo.webp",
+      "width": 1920,
+      "height": 1080
+    },
+    "par-04-habitado": {
+      "src": "/media/studies/centro-urbano-super-green/par-04-habitado.webp",
+      "width": 1365,
+      "height": 768
+    },
+    "par-05-modelo": {
+      "src": "/media/studies/centro-urbano-super-green/par-05-modelo.webp",
+      "width": 1920,
+      "height": 1080
+    },
+    "par-05-habitado": {
+      "src": "/media/studies/centro-urbano-super-green/par-05-habitado.webp",
+      "width": 1365,
+      "height": 768
+    },
+    "galeria-r1-cenital": {
+      "src": "/media/studies/centro-urbano-super-green/galeria-r1-cenital.webp",
+      "width": 1920,
+      "height": 1280
+    },
+    "galeria-r3-parque": {
+      "src": "/media/studies/centro-urbano-super-green/galeria-r3-parque.webp",
+      "width": 1920,
+      "height": 1278
+    },
+    "galeria-r4-pasarela": {
+      "src": "/media/studies/centro-urbano-super-green/galeria-r4-pasarela.webp",
+      "width": 1920,
+      "height": 1278
+    },
+    "galeria-r5-puentes": {
+      "src": "/media/studies/centro-urbano-super-green/galeria-r5-puentes.webp",
+      "width": 1920,
+      "height": 1278
+    },
+    "galeria-r7-oculo": {
+      "src": "/media/studies/centro-urbano-super-green/galeria-r7-oculo.webp",
+      "width": 1920,
+      "height": 1278
+    },
+    "galeria-r8-galeria": {
+      "src": "/media/studies/centro-urbano-super-green/galeria-r8-galeria.webp",
+      "width": 1920,
+      "height": 1278
+    },
+    "galeria-r9-luces": {
+      "src": "/media/studies/centro-urbano-super-green/galeria-r9-luces.webp",
+      "width": 1920,
+      "height": 1278
+    },
+    "galeria-r10-agua": {
+      "src": "/media/studies/centro-urbano-super-green/galeria-r10-agua.webp",
+      "width": 1920,
+      "height": 1278
+    },
+    "galeria-r11-cubierta": {
+      "src": "/media/studies/centro-urbano-super-green/galeria-r11-cubierta.webp",
+      "width": 1920,
+      "height": 1278
+    },
+    "galeria-l26-terraza": {
+      "src": "/media/studies/centro-urbano-super-green/galeria-l26-terraza.webp",
+      "width": 1920,
+      "height": 1080
+    },
+    "diag-ubicacion": {
+      "src": "/media/studies/centro-urbano-super-green/diag-ubicacion.webp",
+      "width": 1920,
+      "height": 1278
+    },
+    "diag-emplazamiento": {
+      "src": "/media/studies/centro-urbano-super-green/diag-emplazamiento.webp",
+      "width": 1920,
+      "height": 1278
+    },
+    "diag-zonificacion": {
+      "src": "/media/studies/centro-urbano-super-green/diag-zonificacion.webp",
+      "width": 1920,
+      "height": 1278
+    },
+    "etapa-1a-explotada": {
+      "src": "/media/studies/centro-urbano-super-green/etapa-1a-explotada.webp",
+      "width": 1920,
+      "height": 1278
+    },
+    "etapa-1b-ensamblada": {
+      "src": "/media/studies/centro-urbano-super-green/etapa-1b-ensamblada.webp",
+      "width": 1920,
+      "height": 1278
+    },
+    "etapa-2a-explotada": {
+      "src": "/media/studies/centro-urbano-super-green/etapa-2a-explotada.webp",
+      "width": 1920,
+      "height": 1278
+    },
+    "etapa-2b-ensamblada": {
+      "src": "/media/studies/centro-urbano-super-green/etapa-2b-ensamblada.webp",
+      "width": 1920,
+      "height": 1278
+    },
+    "etapa-3a-explotada": {
+      "src": "/media/studies/centro-urbano-super-green/etapa-3a-explotada.webp",
+      "width": 1920,
+      "height": 1278
+    },
+    "etapa-3b-ensamblada": {
+      "src": "/media/studies/centro-urbano-super-green/etapa-3b-ensamblada.webp",
+      "width": 1920,
+      "height": 1278
+    },
+    "etapa-4a-explotada": {
+      "src": "/media/studies/centro-urbano-super-green/etapa-4a-explotada.webp",
+      "width": 1920,
+      "height": 1278
+    },
+    "etapa-4b-ensamblada": {
+      "src": "/media/studies/centro-urbano-super-green/etapa-4b-ensamblada.webp",
+      "width": 1920,
+      "height": 1278
+    },
+    "corte-esquematico": {
+      "src": "/media/studies/centro-urbano-super-green/corte-esquematico.webp",
+      "width": 1920,
+      "height": 1278
+    },
+    "planta-niveles-0-1": {
+      "src": "/media/studies/centro-urbano-super-green/planta-niveles-0-1.webp",
+      "width": 1920,
+      "height": 1278
+    },
+    "planta-niveles-2-3": {
+      "src": "/media/studies/centro-urbano-super-green/planta-niveles-2-3.webp",
+      "width": 1920,
+      "height": 1278
+    }
+  }
+}

@@ -47,6 +47,7 @@ export const siteConfig = {
   navigation: [
     { label: 'Estudio', to: '/#estudio' },
     { label: 'Proyectos', to: '/proyectos' },
+    { label: 'Estudios', to: '/estudios' },
     { label: 'Contacto', to: '/contacto' },
   ],
   heroHeadline: 'Diseñamos tu proyecto y lo hacemos realidad.',

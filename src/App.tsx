@@ -7,6 +7,8 @@ import { SiteStatusGate } from './components/SiteStatusGate';
 import { HomePage } from './pages/HomePage';
 import { PortfolioPage } from './pages/PortfolioPage';
 import { ProjectDetailPage } from './pages/ProjectDetailPage';
+import { StudiesPage } from './pages/StudiesPage';
+import { StudyDetailPage } from './pages/StudyDetailPage';
 import { CATEGORY_FILTERS } from './data/projects';
 import { ContactPage } from './pages/ContactPage';
 
@@ -26,6 +28,8 @@ export default function App() {
               element={<Navigate to="/proyectos?categoria=hoteles" replace />}
             />
             <Route path="/proyectos/:slug" element={<ProjectDetailPage />} />
+            <Route path="/estudios" element={<StudiesPage />} />
+            <Route path="/estudios/:slug" element={<StudyDetailPage />} />
             {CATEGORY_FILTERS.map(({ key }) => (
               <Route
                 key={key}
